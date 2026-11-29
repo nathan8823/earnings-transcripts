@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Nov 28, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Nov 29, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Nov 23–Nov 29)
 | Date | Time | Ticker | Company | Est. EPS |
@@ -186,7 +186,7 @@
 | Jan 29 | BMO | CHD | Church & Dwight | $1.02 |
 | Jan 29 | BMO | CHTR | Charter Communications | $8.71 |
 | Jan 29 | BMO | CL | Colgate-Palmolive | $0.98 |
-| Jan 29 | BMO | CVX | Chevron Corporation | $5.65 |
+| Jan 29 | BMO | CVX | Chevron Corporation | $5.59 |
 | Jan 29 | BMO | LYB | LyondellBasell | $1.58 |
 | Jan 29 | BMO | XOM | ExxonMobil | $4.09 |
 | Feb 01 | BMO | APTV | Aptiv | $1.49 |

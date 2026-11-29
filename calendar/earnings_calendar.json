@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:20:17.570851Z",
+  "updated_at": "2026-11-29T08:19:59.900798Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -1905,7 +1905,7 @@
       "sector": "Energy",
       "date": "2027-01-29",
       "time": "BMO",
-      "eps_estimate": 5.65,
+      "eps_estimate": 5.59,
       "revenue_estimate": 66182996610
     },
     {
