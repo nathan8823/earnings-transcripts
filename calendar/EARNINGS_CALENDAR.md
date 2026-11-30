@@ -1,13 +1,7 @@
 # S&P 500 Earnings Calendar
-> Last updated: Nov 29, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Nov 30, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
-## This Week (Nov 23–Nov 29)
-| Date | Time | Ticker | Company | Est. EPS |
-|------|------|--------|---------|----------|
-| Nov 23 | AMC | A | Agilent Technologies | $1.55 |
-| Nov 23 | BMO | CRWD | CrowdStrike | $0.36 |
-
-## Next Week (Nov 30–Dec 06)
+## This Week (Nov 30–Dec 06)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 01 | BMO | CPRT | Copart | $0.39 |
@@ -20,7 +14,7 @@
 | Dec 03 | BMO | KR | Kroger | $1.16 |
 | Dec 03 | AMC | ULTA | Ulta Beauty | $5.66 |
 
-## Later (Dec 07+)
+## Next Week (Dec 07–Dec 13)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 08 | BMO | AZO | AutoZone | $35.47 |
@@ -31,6 +25,10 @@
 | Dec 09 | BMO | CPB | Campbell's Company (The) | $0.41 |
 | Dec 10 | BMO | CIEN | Ciena | $2.08 |
 | Dec 10 | AMC | COST | Costco | $4.90 |
+
+## Later (Dec 14+)
+| Date | Time | Ticker | Company | Est. EPS |
+|------|------|--------|---------|----------|
 | Dec 14 | AMC | ORCL | Oracle Corporation | $1.89 |
 | Dec 15 | AMC | LEN | Lennar | $1.44 |
 | Dec 15 | AMC | NDSN | Nordson Corporation | $3.46 |
@@ -103,7 +101,7 @@
 | Jan 26 | BMO | LMT | Lockheed Martin | $8.34 |
 | Jan 26 | BMO | MSCI | MSCI Inc. | $5.09 |
 | Jan 26 | BMO | NOC | Northrop Grumman | $7.95 |
-| Jan 26 | AMC | PKG | Packaging Corporation of America | $2.82 |
+| Jan 26 | AMC | PKG | Packaging Corporation of America | $2.81 |
 | Jan 26 | AMC | PPG | PPG Industries | $1.68 |
 | Jan 26 | BMO | RCL | Royal Caribbean Group | $3.56 |
 | Jan 26 | BMO | ROP | Roper Technologies | $5.97 |
@@ -257,7 +255,7 @@
 | Feb 03 | BMO | GEHC | GE HealthCare | $1.56 |
 | Feb 03 | AMC | GL | Globe Life | $3.61 |
 | Feb 03 | AMC | GOOG | Alphabet Inc.(Class C) | $3.25 |
-| Feb 03 | AMC | GOOGL | Alphabet Inc.(Class A) | $3.25 |
+| Feb 03 | AMC | GOOGL | Alphabet Inc.(Class A) | $3.26 |
 | Feb 03 | BMO | IEX | IDEX Corporation | $2.30 |
 | Feb 03 | BMO | JCI | Johnson Controls | $1.21 |
 | Feb 03 | BMO | LII | Lennox International | $3.48 |

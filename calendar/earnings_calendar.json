@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:19:59.900798Z",
+  "updated_at": "2026-11-30T08:24:56.404750Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -207,8 +207,8 @@
       "sector": "Health Care",
       "date": "2026-11-05",
       "time": "BMO",
-      "eps_estimate": 0.59,
-      "revenue_estimate": 3790333330
+      "eps_estimate": 0.6,
+      "revenue_estimate": 3805250000
     },
     {
       "ticker": "WBD",
@@ -1158,7 +1158,7 @@
       "sector": "Materials",
       "date": "2027-01-26",
       "time": "AMC",
-      "eps_estimate": 2.82,
+      "eps_estimate": 2.81,
       "revenue_estimate": 2612409790
     },
     {
@@ -1393,7 +1393,7 @@
       "date": "2027-01-27",
       "time": "AMC",
       "eps_estimate": 8.72,
-      "revenue_estimate": 75180008660
+      "revenue_estimate": 75180017350
     },
     {
       "ticker": "MSFT",
@@ -2536,7 +2536,7 @@
       "date": "2027-02-03",
       "time": "AMC",
       "eps_estimate": 3.25,
-      "revenue_estimate": 142333501680
+      "revenue_estimate": 142328462120
     },
     {
       "ticker": "GOOGL",
@@ -2544,8 +2544,8 @@
       "sector": "Communication Services",
       "date": "2027-02-03",
       "time": "AMC",
-      "eps_estimate": 3.25,
-      "revenue_estimate": 142333501680
+      "eps_estimate": 3.26,
+      "revenue_estimate": 142328462120
     },
     {
       "ticker": "IEX",
@@ -2706,7 +2706,7 @@
       "date": "2027-02-04",
       "time": "BMO",
       "eps_estimate": 1.5,
-      "revenue_estimate": 12675540260
+      "revenue_estimate": 12670198250
     },
     {
       "ticker": "CAH",
@@ -4504,26 +4504,6 @@
   ],
   "this_week": [
     {
-      "ticker": "A",
-      "company": "Agilent Technologies",
-      "sector": "Health Care",
-      "date": "2026-11-23",
-      "time": "AMC",
-      "eps_estimate": 1.55,
-      "revenue_estimate": 1974702310
-    },
-    {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
-      "sector": "Information Technology",
-      "date": "2026-11-23",
-      "time": "BMO",
-      "eps_estimate": 0.36,
-      "revenue_estimate": 1643505250
-    }
-  ],
-  "next_week": [
-    {
       "ticker": "CPRT",
       "company": "Copart",
       "sector": "Industrials",
@@ -4603,6 +4583,80 @@
       "time": "AMC",
       "eps_estimate": 5.66,
       "revenue_estimate": 2999489630
+    }
+  ],
+  "next_week": [
+    {
+      "ticker": "AZO",
+      "company": "AutoZone",
+      "sector": "Consumer Discretionary",
+      "date": "2026-12-08",
+      "time": "BMO",
+      "eps_estimate": 35.47,
+      "revenue_estimate": 4948484700
+    },
+    {
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "sector": "Consumer Discretionary",
+      "date": "2026-12-08",
+      "time": "AMC",
+      "eps_estimate": 1.03,
+      "revenue_estimate": 2313505530
+    },
+    {
+      "ticker": "SNPS",
+      "company": "Synopsys",
+      "sector": "Information Technology",
+      "date": "2026-12-08",
+      "time": "AMC",
+      "eps_estimate": 4.13,
+      "revenue_estimate": 2561772130
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "sector": "Information Technology",
+      "date": "2026-12-09",
+      "time": "AMC",
+      "eps_estimate": 6.33,
+      "revenue_estimate": 6830593430
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "sector": "Information Technology",
+      "date": "2026-12-09",
+      "time": "AMC",
+      "eps_estimate": 3.83,
+      "revenue_estimate": 34906205760
+    },
+    {
+      "ticker": "CPB",
+      "company": "Campbell's Company (The)",
+      "sector": "Consumer Staples",
+      "date": "2026-12-09",
+      "time": "BMO",
+      "eps_estimate": 0.41,
+      "revenue_estimate": 2560925500
+    },
+    {
+      "ticker": "CIEN",
+      "company": "Ciena",
+      "sector": "Information Technology",
+      "date": "2026-12-10",
+      "time": "BMO",
+      "eps_estimate": 2.08,
+      "revenue_estimate": 1759664870
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco",
+      "sector": "Consumer Staples",
+      "date": "2026-12-10",
+      "time": "AMC",
+      "eps_estimate": 4.9,
+      "revenue_estimate": 74519076690
     }
   ]
 }
