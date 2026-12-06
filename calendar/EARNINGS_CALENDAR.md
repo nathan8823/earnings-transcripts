@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 05, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 06, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Nov 30–Dec 06)
 _No earnings scheduled._
@@ -78,7 +78,7 @@ _No earnings scheduled._
 | Jan 25 | AMC | BKR | Baker Hughes | $0.68 |
 | Jan 25 | AMC | BRO | Brown & Brown | $0.90 |
 | Jan 25 | AMC | NUE | Nucor | $6.15 |
-| Jan 25 | AMC | STLD | Steel Dynamics | $5.86 |
+| Jan 25 | AMC | STLD | Steel Dynamics | $5.93 |
 | Jan 25 | AMC | WRB | W. R. Berkley Corporation | $1.21 |
 | Jan 26 | BMO | BA | Boeing | $-0.76 |
 | Jan 26 | AMC | BXP | BXP, Inc. | $0.51 |
@@ -147,7 +147,7 @@ _No earnings scheduled._
 | Jan 28 | AMC | HIG | Hartford (The) | $3.20 |
 | Jan 28 | BMO | HON | Honeywell | $2.45 |
 | Jan 28 | AMC | INTC | Intel | $0.25 |
-| Jan 28 | BMO | IP | International Paper | $0.43 |
+| Jan 28 | BMO | IP | International Paper | $0.42 |
 | Jan 28 | AMC | KLAC | KLA Corporation | $1.45 |
 | Jan 28 | BMO | LHX | L3Harris | $3.18 |
 | Jan 28 | BMO | MA | Mastercard | $5.11 |
@@ -376,9 +376,9 @@ _No earnings scheduled._
 | Feb 11 | AMC | EQR | Equity Residential | $0.37 |
 | Feb 11 | AMC | ES | Eversource Energy | $1.11 |
 | Feb 11 | BMO | ETR | Entergy | $0.68 |
-| Feb 11 | BMO | EXC | Exelon | $0.71 |
+| Feb 11 | BMO | EXC | Exelon | $0.70 |
 | Feb 11 | AMC | EXPE | Expedia Group | $4.30 |
-| Feb 11 | BMO | FRT | Federal Realty Investment Trust | $0.75 |
+| Feb 11 | BMO | FRT | Federal Realty Investment Trust | $0.74 |
 | Feb 11 | BMO | IQV | IQVIA | $3.57 |
 | Feb 11 | AMC | IR | Ingersoll Rand | $1.01 |
 | Feb 11 | BMO | IRM | Iron Mountain | $0.69 |
@@ -485,7 +485,7 @@ _No earnings scheduled._
 | Feb 25 | BMO | PNW | Pinnacle West Capital | $-0.06 |
 | Feb 25 | BMO | Q | Qnity Electronics | $1.28 |
 | Feb 25 | BMO | SJM | J.M. Smucker Company (The) | $2.29 |
-| Feb 25 | BMO | SO | Southern Company | $0.37 |
+| Feb 25 | BMO | SO | Southern Company | $0.35 |
 | Feb 25 | AMC | SOLV | Solventum | $1.77 |
 | Feb 25 | BMO | SRE | Sempra | $1.18 |
 | Feb 25 | AMC | TTD | Trade Desk (The) | $0.41 |
@@ -506,7 +506,7 @@ _No earnings scheduled._
 | Mar 04 | AMC | ROST | Ross Stores | $2.24 |
 | Mar 11 | AMC | COO | Cooper Companies (The) | $1.02 |
 | Mar 11 | BMO | DG | Dollar General | $2.00 |
-| Mar 11 | AMC | ULTA | Ulta Beauty | $9.08 |
+| Mar 11 | AMC | ULTA | Ulta Beauty | $9.09 |
 | Mar 15 | BMO | DLTR | Dollar Tree | $2.59 |
 | Mar 17 | BMO | WSM | Williams-Sonoma, Inc. | $3.26 |
 
