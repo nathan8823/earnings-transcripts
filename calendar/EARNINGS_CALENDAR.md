@@ -1,10 +1,7 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 06, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 07, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
-## This Week (Nov 30–Dec 06)
-_No earnings scheduled._
-
-## Next Week (Dec 07–Dec 13)
+## This Week (Dec 07–Dec 13)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 08 | BMO | AZO | AutoZone | $35.35 |
@@ -16,7 +13,7 @@ _No earnings scheduled._
 | Dec 10 | BMO | CIEN | Ciena | $2.08 |
 | Dec 10 | AMC | COST | Costco | $4.91 |
 
-## Later (Dec 14+)
+## Next Week (Dec 14–Dec 20)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 14 | AMC | ORCL | Oracle Corporation | $1.89 |
@@ -28,11 +25,15 @@ _No earnings scheduled._
 | Dec 17 | BMO | FDS | FactSet | $5.00 |
 | Dec 17 | BMO | GIS | General Mills | $0.94 |
 | Dec 17 | BMO | LW | Lamb Weston | $0.87 |
-| Dec 17 | AMC | MU | Micron Technology | $38.19 |
+| Dec 17 | AMC | MU | Micron Technology | $38.26 |
 | Dec 17 | AMC | NKE | Nike, Inc. | $0.38 |
 | Dec 18 | BMO | CCL | Carnival | $0.22 |
 | Dec 18 | BMO | DRI | Darden Restaurants | $2.25 |
 | Dec 18 | BMO | PAYX | Paychex | $1.28 |
+
+## Later (Dec 21+)
+| Date | Time | Ticker | Company | Est. EPS |
+|------|------|--------|---------|----------|
 | Jan 06 | BMO | CAG | Conagra Brands | $0.34 |
 | Jan 07 | AMC | STZ | Constellation Brands | $2.72 |
 | Jan 12 | BMO | UNH | UnitedHealth Group | $2.27 |
@@ -181,7 +182,7 @@ _No earnings scheduled._
 | Feb 01 | BMO | DIS | Walt Disney Company (The) | $2.06 |
 | Feb 01 | AMC | DOC | Healthpeak Properties | — |
 | Feb 01 | AMC | DVA | DaVita | $4.13 |
-| Feb 01 | BMO | IDXX | Idexx Laboratories | $3.31 |
+| Feb 01 | BMO | IDXX | Idexx Laboratories | $3.32 |
 | Feb 01 | AMC | NXPI | NXP Semiconductors | $4.37 |
 | Feb 01 | AMC | PLTR | Palantir Technologies | $0.52 |
 | Feb 01 | BMO | RVTY | Revvity | $1.62 |
@@ -252,7 +253,7 @@ _No earnings scheduled._
 | Feb 03 | BMO | LLY | Lilly (Eli) | $11.26 |
 | Feb 03 | AMC | MAA | Mid-America Apartment Communities | — |
 | Feb 03 | AMC | MCK | McKesson Corporation | $10.91 |
-| Feb 03 | BMO | ODFL | Old Dominion | $1.51 |
+| Feb 03 | BMO | ODFL | Old Dominion | $1.50 |
 | Feb 03 | BMO | PSX | Phillips 66 | $10.75 |
 | Feb 03 | AMC | QCOM | Qualcomm | $2.25 |
 | Feb 03 | AMC | STE | Steris | $2.79 |
@@ -269,7 +270,7 @@ _No earnings scheduled._
 | Feb 04 | BMO | CI | Cigna | $7.14 |
 | Feb 04 | BMO | CMI | Cummins | $7.71 |
 | Feb 04 | BMO | CMS | CMS Energy | $0.98 |
-| Feb 04 | BMO | COP | ConocoPhillips | $3.61 |
+| Feb 04 | BMO | COP | ConocoPhillips | $3.58 |
 | Feb 04 | AMC | CPT | Camden Property Trust | $0.07 |
 | Feb 04 | BMO | FOX | Fox Corporation(Class B) | — |
 | Feb 04 | BMO | FOXA | Fox Corporation(Class A) | $0.53 |
@@ -352,7 +353,7 @@ _No earnings scheduled._
 | Feb 10 | AMC | MET | MetLife | $2.64 |
 | Feb 10 | BMO | MLM | Martin Marietta Materials | $3.06 |
 | Feb 10 | BMO | NI | NiSource | $0.58 |
-| Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.78 |
+| Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.77 |
 | Feb 10 | AMC | PAYC | Paycom | $3.77 |
 | Feb 10 | AMC | ROL | Rollins, Inc. | $0.25 |
 | Feb 10 | AMC | SNDK | Sandisk | $7.14 |
@@ -475,7 +476,7 @@ _No earnings scheduled._
 | Feb 24 | AMC | UHS | Universal Health Services | $5.59 |
 | Feb 24 | AMC | VICI | Vici Properties | $0.73 |
 | Feb 25 | AMC | ADSK | Autodesk | $3.24 |
-| Feb 25 | AMC | DELL | Dell Technologies | $8.57 |
+| Feb 25 | AMC | DELL | Dell Technologies | $8.59 |
 | Feb 25 | BMO | EME | Emcor | $9.50 |
 | Feb 25 | AMC | GDDY | GoDaddy | $2.64 |
 | Feb 25 | BMO | HRL | Hormel Foods | $0.29 |
