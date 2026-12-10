@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:23:42.183739Z",
+  "updated_at": "2026-12-10T08:24:05.039095Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -31,40 +31,13 @@
       "revenue_estimate": 8708430780
     },
     {
-      "ticker": "AZO",
-      "company": "AutoZone",
-      "sector": "Consumer Discretionary",
-      "date": "2026-12-08",
-      "time": "BMO",
-      "eps_estimate": 31.33,
-      "revenue_estimate": 4559763500
-    },
-    {
-      "ticker": "LULU",
-      "company": "Lululemon Athletica",
-      "sector": "Consumer Discretionary",
-      "date": "2026-12-08",
-      "time": "AMC",
-      "eps_estimate": 1.03,
-      "revenue_estimate": 2313316660
-    },
-    {
-      "ticker": "SNPS",
-      "company": "Synopsys",
-      "sector": "Information Technology",
-      "date": "2026-12-08",
-      "time": "AMC",
-      "eps_estimate": 4.13,
-      "revenue_estimate": 2563072130
-    },
-    {
       "ticker": "ADBE",
       "company": "Adobe Inc.",
       "sector": "Information Technology",
       "date": "2026-12-09",
       "time": "AMC",
-      "eps_estimate": 6.33,
-      "revenue_estimate": 6828054380
+      "eps_estimate": 7.32,
+      "revenue_estimate": 7324643720
     },
     {
       "ticker": "AVGO",
@@ -72,8 +45,8 @@
       "sector": "Information Technology",
       "date": "2026-12-09",
       "time": "AMC",
-      "eps_estimate": 3.83,
-      "revenue_estimate": 34893761030
+      "eps_estimate": 4.25,
+      "revenue_estimate": 38799264880
     },
     {
       "ticker": "CPB",
@@ -81,8 +54,8 @@
       "sector": "Consumer Staples",
       "date": "2026-12-09",
       "time": "BMO",
-      "eps_estimate": 0.42,
-      "revenue_estimate": 2562159500
+      "eps_estimate": 0.41,
+      "revenue_estimate": 2517588130
     },
     {
       "ticker": "CIEN",
@@ -109,7 +82,7 @@
       "date": "2026-12-14",
       "time": "AMC",
       "eps_estimate": 1.89,
-      "revenue_estimate": 21325430780
+      "revenue_estimate": 21317476060
     },
     {
       "ticker": "NDSN",
@@ -136,7 +109,7 @@
       "date": "2026-12-16",
       "time": "AMC",
       "eps_estimate": 1.44,
-      "revenue_estimate": 8807713350
+      "revenue_estimate": 8765866660
     },
     {
       "ticker": "ACN",
@@ -145,7 +118,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 3.94,
-      "revenue_estimate": 19372508440
+      "revenue_estimate": 19370282360
     },
     {
       "ticker": "CTAS",
@@ -154,7 +127,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 1.36,
-      "revenue_estimate": 3028590620
+      "revenue_estimate": 3028259850
     },
     {
       "ticker": "FDS",
@@ -163,7 +136,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 5.0,
-      "revenue_estimate": 643570990
+      "revenue_estimate": 643387350
     },
     {
       "ticker": "GIS",
@@ -172,7 +145,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 0.94,
-      "revenue_estimate": 4710309070
+      "revenue_estimate": 4714309070
     },
     {
       "ticker": "LW",
@@ -198,8 +171,8 @@
       "sector": "Consumer Discretionary",
       "date": "2026-12-17",
       "time": "AMC",
-      "eps_estimate": 0.38,
-      "revenue_estimate": 11104993840
+      "eps_estimate": 0.39,
+      "revenue_estimate": 11110956580
     },
     {
       "ticker": "CCL",
@@ -208,7 +181,7 @@
       "date": "2026-12-18",
       "time": "BMO",
       "eps_estimate": 0.22,
-      "revenue_estimate": 6477056310
+      "revenue_estimate": 6471316500
     },
     {
       "ticker": "DRI",
@@ -216,8 +189,8 @@
       "sector": "Consumer Discretionary",
       "date": "2026-12-18",
       "time": "BMO",
-      "eps_estimate": 2.25,
-      "revenue_estimate": 3274291980
+      "eps_estimate": 2.26,
+      "revenue_estimate": 3274328340
     },
     {
       "ticker": "PAYX",
@@ -253,7 +226,7 @@
       "date": "2027-01-12",
       "time": "BMO",
       "eps_estimate": 2.27,
-      "revenue_estimate": 112400806360
+      "revenue_estimate": 112440650450
     },
     {
       "ticker": "DAL",
@@ -332,7 +305,7 @@
       "date": "2027-01-15",
       "time": "BMO",
       "eps_estimate": 1.48,
-      "revenue_estimate": 2396524420
+      "revenue_estimate": 2396871580
     },
     {
       "ticker": "JBHT",
@@ -386,7 +359,7 @@
       "date": "2027-01-19",
       "time": "BMO",
       "eps_estimate": 1.3,
-      "revenue_estimate": 6075330580
+      "revenue_estimate": 6070729030
     },
     {
       "ticker": "FAST",
@@ -440,7 +413,7 @@
       "date": "2027-01-19",
       "time": "AMC",
       "eps_estimate": 0.68,
-      "revenue_estimate": 13446273790
+      "revenue_estimate": 13446347470
     },
     {
       "ticker": "HAL",
@@ -459,15 +432,6 @@
       "time": "BMO",
       "eps_estimate": 0.5,
       "revenue_estimate": 2130661980
-    },
-    {
-      "ticker": "PLD",
-      "company": "Prologis",
-      "sector": "Real Estate",
-      "date": "2027-01-20",
-      "time": "BMO",
-      "eps_estimate": 0.76,
-      "revenue_estimate": 2244048830
     },
     {
       "ticker": "TDY",
@@ -511,7 +475,7 @@
       "sector": "Materials",
       "date": "2027-01-21",
       "time": "BMO",
-      "eps_estimate": 1.05,
+      "eps_estimate": 1.01,
       "revenue_estimate": 8912003400
     },
     {
@@ -521,7 +485,7 @@
       "date": "2027-01-21",
       "time": "BMO",
       "eps_estimate": 2.03,
-      "revenue_estimate": 13298054320
+      "revenue_estimate": 13297050440
     },
     {
       "ticker": "HBAN",
@@ -558,6 +522,15 @@
       "time": "BMO",
       "eps_estimate": 3.08,
       "revenue_estimate": 2290843000
+    },
+    {
+      "ticker": "PLD",
+      "company": "Prologis",
+      "sector": "Real Estate",
+      "date": "2027-01-21",
+      "time": "BMO",
+      "eps_estimate": 0.76,
+      "revenue_estimate": 2244048830
     },
     {
       "ticker": "SCHW",
@@ -611,7 +584,7 @@
       "date": "2027-01-25",
       "time": "AMC",
       "eps_estimate": 0.68,
-      "revenue_estimate": 8264228139
+      "revenue_estimate": 8265881659
     },
     {
       "ticker": "BRO",
@@ -619,7 +592,7 @@
       "sector": "Financials",
       "date": "2027-01-25",
       "time": "AMC",
-      "eps_estimate": 0.9,
+      "eps_estimate": 0.88,
       "revenue_estimate": 1592706820
     },
     {
@@ -673,8 +646,8 @@
       "sector": "Information Technology",
       "date": "2027-01-26",
       "time": "AMC",
-      "eps_estimate": 4.32,
-      "revenue_estimate": 880367900
+      "eps_estimate": 4.33,
+      "revenue_estimate": 879818880
     },
     {
       "ticker": "GLW",
@@ -692,7 +665,7 @@
       "date": "2027-01-26",
       "time": "BMO",
       "eps_estimate": 8.21,
-      "revenue_estimate": 20018993230
+      "revenue_estimate": 20019045860
     },
     {
       "ticker": "IBKR",
@@ -718,8 +691,8 @@
       "sector": "Health Care",
       "date": "2027-01-26",
       "time": "BMO",
-      "eps_estimate": 2.01,
-      "revenue_estimate": 26409307360
+      "eps_estimate": 2.52,
+      "revenue_estimate": 26398374030
     },
     {
       "ticker": "LMT",
@@ -872,7 +845,7 @@
       "date": "2027-01-27",
       "time": "BMO",
       "eps_estimate": 2.92,
-      "revenue_estimate": 5678130600
+      "revenue_estimate": 5678221270
     },
     {
       "ticker": "APH",
@@ -899,7 +872,7 @@
       "date": "2027-01-27",
       "time": "BMO",
       "eps_estimate": 2.48,
-      "revenue_estimate": 7493700400
+      "revenue_estimate": 7492215380
     },
     {
       "ticker": "FICO",
@@ -917,7 +890,7 @@
       "date": "2027-01-27",
       "time": "BMO",
       "eps_estimate": 4.57,
-      "revenue_estimate": 14752615210
+      "revenue_estimate": 14736269070
     },
     {
       "ticker": "GEV",
@@ -1042,7 +1015,7 @@
       "sector": "Financials",
       "date": "2027-01-27",
       "time": "BMO",
-      "eps_estimate": 3.99,
+      "eps_estimate": 4.0,
       "revenue_estimate": 19998340000
     },
     {
@@ -1051,8 +1024,8 @@
       "sector": "Financials",
       "date": "2027-01-27",
       "time": "AMC",
-      "eps_estimate": 3.27,
-      "revenue_estimate": 4212180560
+      "eps_estimate": 3.31,
+      "revenue_estimate": 4221953120
     },
     {
       "ticker": "SBUX",
@@ -1178,7 +1151,7 @@
       "date": "2027-01-28",
       "time": "BMO",
       "eps_estimate": 0.61,
-      "revenue_estimate": 29815935640
+      "revenue_estimate": 29811186130
     },
     {
       "ticker": "CSX",
@@ -1187,7 +1160,7 @@
       "date": "2027-01-28",
       "time": "AMC",
       "eps_estimate": 0.52,
-      "revenue_estimate": 3978393370
+      "revenue_estimate": 3982953020
     },
     {
       "ticker": "DECK",
@@ -1250,7 +1223,7 @@
       "date": "2027-01-28",
       "time": "AMC",
       "eps_estimate": 0.25,
-      "revenue_estimate": 15618519180
+      "revenue_estimate": 15617554360
     },
     {
       "ticker": "IP",
@@ -1258,8 +1231,8 @@
       "sector": "Materials",
       "date": "2027-01-28",
       "time": "BMO",
-      "eps_estimate": 0.42,
-      "revenue_estimate": 6241791270
+      "eps_estimate": 0.52,
+      "revenue_estimate": 4552367040
     },
     {
       "ticker": "KLAC",
@@ -1286,7 +1259,7 @@
       "date": "2027-01-28",
       "time": "BMO",
       "eps_estimate": 5.11,
-      "revenue_estimate": 9909635700
+      "revenue_estimate": 9907800110
     },
     {
       "ticker": "MO",
@@ -1340,7 +1313,7 @@
       "date": "2027-01-28",
       "time": "BMO",
       "eps_estimate": 2.51,
-      "revenue_estimate": 4161827250
+      "revenue_estimate": 4154166570
     },
     {
       "ticker": "REGN",
@@ -1376,7 +1349,7 @@
       "date": "2027-01-28",
       "time": "BMO",
       "eps_estimate": 7.12,
-      "revenue_estimate": 12845614090
+      "revenue_estimate": 12843632470
     },
     {
       "ticker": "TSCO",
@@ -1402,8 +1375,8 @@
       "sector": "Energy",
       "date": "2027-01-28",
       "time": "BMO",
-      "eps_estimate": 18.84,
-      "revenue_estimate": 41488625390
+      "eps_estimate": 18.6,
+      "revenue_estimate": 40508524680
     },
     {
       "ticker": "VZ",
@@ -1439,7 +1412,7 @@
       "date": "2027-01-29",
       "time": "BMO",
       "eps_estimate": 4.77,
-      "revenue_estimate": 4598478270
+      "revenue_estimate": 4643601460
     },
     {
       "ticker": "APD",
@@ -1501,7 +1474,7 @@
       "sector": "Energy",
       "date": "2027-01-29",
       "time": "BMO",
-      "eps_estimate": 5.62,
+      "eps_estimate": 5.65,
       "revenue_estimate": 66562815409
     },
     {
@@ -1519,7 +1492,7 @@
       "sector": "Energy",
       "date": "2027-01-29",
       "time": "BMO",
-      "eps_estimate": 4.08,
+      "eps_estimate": 4.11,
       "revenue_estimate": 123400686720
     },
     {
@@ -1537,8 +1510,8 @@
       "sector": "Communication Services",
       "date": "2027-02-01",
       "time": "BMO",
-      "eps_estimate": 2.06,
-      "revenue_estimate": 27924559320
+      "eps_estimate": 2.08,
+      "revenue_estimate": 28053892650
     },
     {
       "ticker": "DOC",
@@ -1591,7 +1564,7 @@
       "date": "2027-02-01",
       "time": "BMO",
       "eps_estimate": 1.62,
-      "revenue_estimate": 761976610
+      "revenue_estimate": 761854460
     },
     {
       "ticker": "SPG",
@@ -1662,8 +1635,8 @@
       "sector": "Industrials",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 1.57,
-      "revenue_estimate": 1781754500
+      "eps_estimate": 1.58,
+      "revenue_estimate": 1789004000
     },
     {
       "ticker": "CAT",
@@ -1815,8 +1788,8 @@
       "sector": "Energy",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 20.45,
-      "revenue_estimate": 42776273540
+      "eps_estimate": 19.63,
+      "revenue_estimate": 43058235780
     },
     {
       "ticker": "MRK",
@@ -1852,7 +1825,7 @@
       "date": "2027-02-02",
       "time": "BMO",
       "eps_estimate": 0.68,
-      "revenue_estimate": 17214044570
+      "revenue_estimate": 17223169570
     },
     {
       "ticker": "PNR",
@@ -1879,7 +1852,7 @@
       "date": "2027-02-02",
       "time": "BMO",
       "eps_estimate": 1.44,
-      "revenue_estimate": 8912483840
+      "revenue_estimate": 8911013250
     },
     {
       "ticker": "SMCI",
@@ -2059,7 +2032,7 @@
       "date": "2027-02-03",
       "time": "BMO",
       "eps_estimate": 2.12,
-      "revenue_estimate": 1622378580
+      "revenue_estimate": 1622991080
     },
     {
       "ticker": "EG",
@@ -2148,8 +2121,8 @@
       "sector": "Industrials",
       "date": "2027-02-03",
       "time": "BMO",
-      "eps_estimate": 1.21,
-      "revenue_estimate": 6513664120
+      "eps_estimate": 1.19,
+      "revenue_estimate": 6513742700
     },
     {
       "ticker": "LII",
@@ -2192,7 +2165,7 @@
       "sector": "Industrials",
       "date": "2027-02-03",
       "time": "BMO",
-      "eps_estimate": 1.5,
+      "eps_estimate": 1.51,
       "revenue_estimate": 1557102080
     },
     {
@@ -2201,8 +2174,8 @@
       "sector": "Energy",
       "date": "2027-02-03",
       "time": "BMO",
-      "eps_estimate": 10.63,
-      "revenue_estimate": 44829715130
+      "eps_estimate": 10.55,
+      "revenue_estimate": 42823793000
     },
     {
       "ticker": "QCOM",
@@ -2310,7 +2283,7 @@
       "date": "2027-02-04",
       "time": "BMO",
       "eps_estimate": 0.56,
-      "revenue_estimate": 5916585760
+      "revenue_estimate": 5916109570
     },
     {
       "ticker": "CI",
@@ -2318,8 +2291,8 @@
       "sector": "Health Care",
       "date": "2027-02-04",
       "time": "BMO",
-      "eps_estimate": 7.14,
-      "revenue_estimate": 75054107120
+      "eps_estimate": 7.11,
+      "revenue_estimate": 75054773780
     },
     {
       "ticker": "CMI",
@@ -2345,8 +2318,8 @@
       "sector": "Energy",
       "date": "2027-02-04",
       "time": "BMO",
-      "eps_estimate": 3.58,
-      "revenue_estimate": 20292222640
+      "eps_estimate": 3.54,
+      "revenue_estimate": 19952778200
     },
     {
       "ticker": "CPT",
@@ -2355,7 +2328,7 @@
       "date": "2027-02-04",
       "time": "AMC",
       "eps_estimate": 0.07,
-      "revenue_estimate": 377083090
+      "revenue_estimate": 376752980
     },
     {
       "ticker": "FOX",
@@ -2479,7 +2452,7 @@
       "date": "2027-02-04",
       "time": "AMC",
       "eps_estimate": 14.9,
-      "revenue_estimate": 1184583450
+      "revenue_estimate": 1184657680
     },
     {
       "ticker": "NWS",
@@ -2514,7 +2487,7 @@
       "sector": "Real Estate",
       "date": "2027-02-04",
       "time": "AMC",
-      "eps_estimate": 0.61,
+      "eps_estimate": 0.63,
       "revenue_estimate": 419440500
     },
     {
@@ -2578,7 +2551,7 @@
       "date": "2027-02-04",
       "time": "BMO",
       "eps_estimate": 0.8,
-      "revenue_estimate": 4085940290
+      "revenue_estimate": 4086697430
     },
     {
       "ticker": "BIIB",
@@ -2587,7 +2560,7 @@
       "date": "2027-02-05",
       "time": "BMO",
       "eps_estimate": 2.76,
-      "revenue_estimate": 2603799780
+      "revenue_estimate": 2572653630
     },
     {
       "ticker": "CBOE",
@@ -2693,7 +2666,7 @@
       "date": "2027-02-09",
       "time": "AMC",
       "eps_estimate": 0.25,
-      "revenue_estimate": 3269272560
+      "revenue_estimate": 3270951130
     },
     {
       "ticker": "CNC",
@@ -2710,8 +2683,8 @@
       "sector": "Health Care",
       "date": "2027-02-09",
       "time": "BMO",
-      "eps_estimate": 1.05,
-      "revenue_estimate": 107621416620
+      "eps_estimate": 1.03,
+      "revenue_estimate": 107642206090
     },
     {
       "ticker": "DD",
@@ -2729,7 +2702,7 @@
       "date": "2027-02-09",
       "time": "BMO",
       "eps_estimate": 2.68,
-      "revenue_estimate": 3047544910
+      "revenue_estimate": 3048041450
     },
     {
       "ticker": "DUK",
@@ -2872,8 +2845,8 @@
       "sector": "Communication Services",
       "date": "2027-02-09",
       "time": "AMC",
-      "eps_estimate": 5.05,
-      "revenue_estimate": 4135218190
+      "eps_estimate": 5.15,
+      "revenue_estimate": 4248368190
     },
     {
       "ticker": "WELL",
@@ -2908,7 +2881,7 @@
       "date": "2027-02-09",
       "time": "BMO",
       "eps_estimate": 5.28,
-      "revenue_estimate": 1656872030
+      "revenue_estimate": 1655640510
     },
     {
       "ticker": "AEE",
@@ -2953,7 +2926,7 @@
       "date": "2027-02-10",
       "time": "BMO",
       "eps_estimate": 0.78,
-      "revenue_estimate": 5176735820
+      "revenue_estimate": 5176731470
     },
     {
       "ticker": "CSCO",
@@ -2971,7 +2944,7 @@
       "date": "2027-02-10",
       "time": "AMC",
       "eps_estimate": 4.28,
-      "revenue_estimate": 2703378690
+      "revenue_estimate": 2703023620
     },
     {
       "ticker": "F",
@@ -2979,7 +2952,7 @@
       "sector": "Consumer Discretionary",
       "date": "2027-02-10",
       "time": "AMC",
-      "eps_estimate": 0.35,
+      "eps_estimate": 0.34,
       "revenue_estimate": 45723355830
     },
     {
@@ -2997,7 +2970,7 @@
       "sector": "Industrials",
       "date": "2027-02-10",
       "time": "BMO",
-      "eps_estimate": 2.63,
+      "eps_estimate": 2.64,
       "revenue_estimate": 1402561590
     },
     {
@@ -3025,7 +2998,7 @@
       "date": "2027-02-10",
       "time": "AMC",
       "eps_estimate": 0.25,
-      "revenue_estimate": 1561604520
+      "revenue_estimate": 1564367750
     },
     {
       "ticker": "HUM",
@@ -3033,8 +3006,8 @@
       "sector": "Health Care",
       "date": "2027-02-10",
       "time": "BMO",
-      "eps_estimate": -7.58,
-      "revenue_estimate": 41395007800
+      "eps_estimate": -7.55,
+      "revenue_estimate": 41402063350
     },
     {
       "ticker": "IFF",
@@ -3133,7 +3106,7 @@
       "date": "2027-02-10",
       "time": "BMO",
       "eps_estimate": 0.55,
-      "revenue_estimate": 8055584220
+      "revenue_estimate": 8058307640
     },
     {
       "ticker": "TMUS",
@@ -3142,7 +3115,7 @@
       "date": "2027-02-10",
       "time": "AMC",
       "eps_estimate": 2.58,
-      "revenue_estimate": 25503300630
+      "revenue_estimate": 25496450590
     },
     {
       "ticker": "TYL",
@@ -3177,7 +3150,7 @@
       "date": "2027-02-10",
       "time": "BMO",
       "eps_estimate": 4.65,
-      "revenue_estimate": 1812041040
+      "revenue_estimate": 1812093980
     },
     {
       "ticker": "ZBH",
@@ -3213,7 +3186,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": 4.37,
-      "revenue_estimate": 11125347500
+      "revenue_estimate": 11121643790
     },
     {
       "ticker": "BAX",
@@ -3240,7 +3213,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": -0.09,
-      "revenue_estimate": 1280995710
+      "revenue_estimate": 1282679220
     },
     {
       "ticker": "DDOG",
@@ -3293,7 +3266,7 @@
       "sector": "Utilities",
       "date": "2027-02-11",
       "time": "AMC",
-      "eps_estimate": 1.11,
+      "eps_estimate": 1.13,
       "revenue_estimate": 3606909810
     },
     {
@@ -3321,7 +3294,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": 4.29,
-      "revenue_estimate": 3730130250
+      "revenue_estimate": 3729545400
     },
     {
       "ticker": "FRT",
@@ -3393,7 +3366,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": 2.03,
-      "revenue_estimate": 1369603800
+      "revenue_estimate": 1388457240
     },
     {
       "ticker": "VRTX",
@@ -3447,7 +3420,7 @@
       "date": "2027-02-16",
       "time": "BMO",
       "eps_estimate": 2.2,
-      "revenue_estimate": 4169410700
+      "revenue_estimate": 4172510700
     },
     {
       "ticker": "DVN",
@@ -3455,8 +3428,8 @@
       "sector": "Energy",
       "date": "2027-02-16",
       "time": "AMC",
-      "eps_estimate": 1.54,
-      "revenue_estimate": 7382422200
+      "eps_estimate": 1.52,
+      "revenue_estimate": 7295022200
     },
     {
       "ticker": "EXE",
@@ -3464,8 +3437,8 @@
       "sector": "Energy",
       "date": "2027-02-16",
       "time": "AMC",
-      "eps_estimate": 1.99,
-      "revenue_estimate": 2087247500
+      "eps_estimate": 1.94,
+      "revenue_estimate": 2094497500
     },
     {
       "ticker": "EXPD",
@@ -3483,7 +3456,7 @@
       "date": "2027-02-16",
       "time": "AMC",
       "eps_estimate": 0.57,
-      "revenue_estimate": 4289586110
+      "revenue_estimate": 4172489370
     },
     {
       "ticker": "GPC",
@@ -3500,7 +3473,7 @@
       "sector": "Information Technology",
       "date": "2027-02-16",
       "time": "AMC",
-      "eps_estimate": 1.01,
+      "eps_estimate": 1.03,
       "revenue_estimate": 3546276720
     },
     {
@@ -3555,7 +3528,7 @@
       "date": "2027-02-17",
       "time": "BMO",
       "eps_estimate": 1.3,
-      "revenue_estimate": 9966766670
+      "revenue_estimate": 9966085710
     },
     {
       "ticker": "CRL",
@@ -3564,7 +3537,7 @@
       "date": "2027-02-17",
       "time": "BMO",
       "eps_estimate": 3.32,
-      "revenue_estimate": 972373070
+      "revenue_estimate": 972283650
     },
     {
       "ticker": "CVNA",
@@ -3600,7 +3573,7 @@
       "date": "2027-02-17",
       "time": "BMO",
       "eps_estimate": 3.67,
-      "revenue_estimate": 3151055730
+      "revenue_estimate": 3149828930
     },
     {
       "ticker": "GRMN",
@@ -3618,7 +3591,7 @@
       "date": "2027-02-17",
       "time": "AMC",
       "eps_estimate": 0.14,
-      "revenue_estimate": 726383250
+      "revenue_estimate": 728807600
     },
     {
       "ticker": "MCO",
@@ -3644,8 +3617,8 @@
       "sector": "Energy",
       "date": "2027-02-17",
       "time": "AMC",
-      "eps_estimate": 1.97,
-      "revenue_estimate": 7503450190
+      "eps_estimate": 1.9,
+      "revenue_estimate": 7261592710
     },
     {
       "ticker": "PODD",
@@ -3761,7 +3734,7 @@
       "date": "2027-02-18",
       "time": "AMC",
       "eps_estimate": 1.17,
-      "revenue_estimate": 755511330
+      "revenue_estimate": 755133500
     },
     {
       "ticker": "FIX",
@@ -3806,7 +3779,7 @@
       "date": "2027-02-18",
       "time": "AMC",
       "eps_estimate": 1.87,
-      "revenue_estimate": 6151180340
+      "revenue_estimate": 6181920770
     },
     {
       "ticker": "POOL",
@@ -3851,7 +3824,7 @@
       "date": "2027-02-18",
       "time": "BMO",
       "eps_estimate": 2.28,
-      "revenue_estimate": 825215000
+      "revenue_estimate": 825121540
     },
     {
       "ticker": "PPL",
@@ -3869,7 +3842,7 @@
       "date": "2027-02-22",
       "time": "BMO",
       "eps_estimate": 0.63,
-      "revenue_estimate": 4410979000
+      "revenue_estimate": 4285989750
     },
     {
       "ticker": "DPZ",
@@ -3895,8 +3868,8 @@
       "sector": "Energy",
       "date": "2027-02-22",
       "time": "AMC",
-      "eps_estimate": 6.72,
-      "revenue_estimate": 5304937500
+      "eps_estimate": 6.65,
+      "revenue_estimate": 5174045880
     },
     {
       "ticker": "OKE",
@@ -3914,7 +3887,7 @@
       "date": "2027-02-23",
       "time": "BMO",
       "eps_estimate": 1.65,
-      "revenue_estimate": 2776172630
+      "revenue_estimate": 2776364140
     },
     {
       "ticker": "CSGP",
@@ -3931,8 +3904,8 @@
       "sector": "Energy",
       "date": "2027-02-23",
       "time": "AMC",
-      "eps_estimate": 5.44,
-      "revenue_estimate": 8258540080
+      "eps_estimate": 5.37,
+      "revenue_estimate": 8039796760
     },
     {
       "ticker": "EQT",
@@ -3940,8 +3913,8 @@
       "sector": "Energy",
       "date": "2027-02-23",
       "time": "AMC",
-      "eps_estimate": 0.61,
-      "revenue_estimate": 2040043480
+      "eps_estimate": 0.59,
+      "revenue_estimate": 2012643480
     },
     {
       "ticker": "FIS",
@@ -4004,7 +3977,7 @@
       "date": "2027-02-23",
       "time": "AMC",
       "eps_estimate": 3.66,
-      "revenue_estimate": 1976808810
+      "revenue_estimate": 2056309740
     },
     {
       "ticker": "LH",
@@ -4013,7 +3986,7 @@
       "date": "2027-02-23",
       "time": "BMO",
       "eps_estimate": 4.51,
-      "revenue_estimate": 3757988650
+      "revenue_estimate": 3757406260
     },
     {
       "ticker": "MDT",
@@ -4021,7 +3994,7 @@
       "sector": "Health Care",
       "date": "2027-02-23",
       "time": "BMO",
-      "eps_estimate": 1.42,
+      "eps_estimate": 1.41,
       "revenue_estimate": 8666989580
     },
     {
@@ -4058,7 +4031,7 @@
       "date": "2027-02-24",
       "time": "AMC",
       "eps_estimate": 1.55,
-      "revenue_estimate": 1973722160
+      "revenue_estimate": 1973864520
     },
     {
       "ticker": "APA",
@@ -4066,8 +4039,8 @@
       "sector": "Energy",
       "date": "2027-02-24",
       "time": "AMC",
-      "eps_estimate": 2.05,
-      "revenue_estimate": 2653431820
+      "eps_estimate": 2.01,
+      "revenue_estimate": 2601265160
     },
     {
       "ticker": "AXON",
@@ -4093,8 +4066,8 @@
       "sector": "Utilities",
       "date": "2027-02-24",
       "time": "BMO",
-      "eps_estimate": 2.57,
-      "revenue_estimate": 8429565409
+      "eps_estimate": 2.44,
+      "revenue_estimate": 8485124100
     },
     {
       "ticker": "CRM",
@@ -4103,7 +4076,7 @@
       "date": "2027-02-24",
       "time": "AMC",
       "eps_estimate": 3.45,
-      "revenue_estimate": 12231519570
+      "revenue_estimate": 12231083910
     },
     {
       "ticker": "EBAY",
@@ -4120,8 +4093,8 @@
       "sector": "Consumer Discretionary",
       "date": "2027-02-24",
       "time": "BMO",
-      "eps_estimate": 1.75,
-      "revenue_estimate": 20754873890
+      "eps_estimate": 1.74,
+      "revenue_estimate": 20756910060
     },
     {
       "ticker": "NRG",
@@ -4139,7 +4112,7 @@
       "date": "2027-02-24",
       "time": "AMC",
       "eps_estimate": 2.87,
-      "revenue_estimate": 130267793180
+      "revenue_estimate": 130266440960
     },
     {
       "ticker": "PSKY",
@@ -4149,6 +4122,15 @@
       "time": "AMC",
       "eps_estimate": 0.19,
       "revenue_estimate": 7029279600
+    },
+    {
+      "ticker": "SNPS",
+      "company": "Synopsys",
+      "sector": "Information Technology",
+      "date": "2027-02-24",
+      "time": "AMC",
+      "eps_estimate": 5.28,
+      "revenue_estimate": 2851796190
     },
     {
       "ticker": "TJX",
@@ -4228,8 +4210,8 @@
       "sector": "Consumer Staples",
       "date": "2027-02-25",
       "time": "BMO",
-      "eps_estimate": 0.29,
-      "revenue_estimate": 3152150000
+      "eps_estimate": 0.3,
+      "revenue_estimate": 3171946500
     },
     {
       "ticker": "INTU",
@@ -4291,8 +4273,8 @@
       "sector": "Utilities",
       "date": "2027-02-25",
       "time": "BMO",
-      "eps_estimate": 0.33,
-      "revenue_estimate": 7005833140
+      "eps_estimate": 0.34,
+      "revenue_estimate": 7025533140
     },
     {
       "ticker": "SOLV",
@@ -4327,8 +4309,8 @@
       "sector": "Utilities",
       "date": "2027-02-25",
       "time": "BMO",
-      "eps_estimate": 1.97,
-      "revenue_estimate": 5743717980
+      "eps_estimate": 2.02,
+      "revenue_estimate": 5707331650
     },
     {
       "ticker": "VTRS",
@@ -4382,7 +4364,16 @@
       "date": "2027-03-01",
       "time": "AMC",
       "eps_estimate": 1.16,
-      "revenue_estimate": 6798881040
+      "revenue_estimate": 6800098900
+    },
+    {
+      "ticker": "AZO",
+      "company": "AutoZone",
+      "sector": "Consumer Discretionary",
+      "date": "2027-03-02",
+      "time": "BMO",
+      "eps_estimate": 30.28,
+      "revenue_estimate": 4535826900
     },
     {
       "ticker": "BBY",
@@ -4418,7 +4409,7 @@
       "date": "2027-03-03",
       "time": "BMO",
       "eps_estimate": 0.51,
-      "revenue_estimate": 1052171230
+      "revenue_estimate": 1055401120
     },
     {
       "ticker": "TGT",
@@ -4436,7 +4427,7 @@
       "date": "2027-03-04",
       "time": "BMO",
       "eps_estimate": 1.37,
-      "revenue_estimate": 35233156020
+      "revenue_estimate": 35223281020
     },
     {
       "ticker": "NTAP",
@@ -4454,7 +4445,7 @@
       "date": "2027-03-04",
       "time": "AMC",
       "eps_estimate": 2.24,
-      "revenue_estimate": 7226284110
+      "revenue_estimate": 7229078800
     },
     {
       "ticker": "COO",
@@ -4493,6 +4484,15 @@
       "revenue_estimate": 5775573760
     },
     {
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "sector": "Consumer Discretionary",
+      "date": "2027-03-16",
+      "time": "AMC",
+      "eps_estimate": 3.42,
+      "revenue_estimate": 3105373710
+    },
+    {
       "ticker": "WSM",
       "company": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
@@ -4504,40 +4504,13 @@
   ],
   "this_week": [
     {
-      "ticker": "AZO",
-      "company": "AutoZone",
-      "sector": "Consumer Discretionary",
-      "date": "2026-12-08",
-      "time": "BMO",
-      "eps_estimate": 31.33,
-      "revenue_estimate": 4559763500
-    },
-    {
-      "ticker": "LULU",
-      "company": "Lululemon Athletica",
-      "sector": "Consumer Discretionary",
-      "date": "2026-12-08",
-      "time": "AMC",
-      "eps_estimate": 1.03,
-      "revenue_estimate": 2313316660
-    },
-    {
-      "ticker": "SNPS",
-      "company": "Synopsys",
-      "sector": "Information Technology",
-      "date": "2026-12-08",
-      "time": "AMC",
-      "eps_estimate": 4.13,
-      "revenue_estimate": 2563072130
-    },
-    {
       "ticker": "ADBE",
       "company": "Adobe Inc.",
       "sector": "Information Technology",
       "date": "2026-12-09",
       "time": "AMC",
-      "eps_estimate": 6.33,
-      "revenue_estimate": 6828054380
+      "eps_estimate": 7.32,
+      "revenue_estimate": 7324643720
     },
     {
       "ticker": "AVGO",
@@ -4545,8 +4518,8 @@
       "sector": "Information Technology",
       "date": "2026-12-09",
       "time": "AMC",
-      "eps_estimate": 3.83,
-      "revenue_estimate": 34893761030
+      "eps_estimate": 4.25,
+      "revenue_estimate": 38799264880
     },
     {
       "ticker": "CPB",
@@ -4554,8 +4527,8 @@
       "sector": "Consumer Staples",
       "date": "2026-12-09",
       "time": "BMO",
-      "eps_estimate": 0.42,
-      "revenue_estimate": 2562159500
+      "eps_estimate": 0.41,
+      "revenue_estimate": 2517588130
     },
     {
       "ticker": "CIEN",
@@ -4584,7 +4557,7 @@
       "date": "2026-12-14",
       "time": "AMC",
       "eps_estimate": 1.89,
-      "revenue_estimate": 21325430780
+      "revenue_estimate": 21317476060
     },
     {
       "ticker": "NDSN",
@@ -4611,7 +4584,7 @@
       "date": "2026-12-16",
       "time": "AMC",
       "eps_estimate": 1.44,
-      "revenue_estimate": 8807713350
+      "revenue_estimate": 8765866660
     },
     {
       "ticker": "ACN",
@@ -4620,7 +4593,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 3.94,
-      "revenue_estimate": 19372508440
+      "revenue_estimate": 19370282360
     },
     {
       "ticker": "CTAS",
@@ -4629,7 +4602,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 1.36,
-      "revenue_estimate": 3028590620
+      "revenue_estimate": 3028259850
     },
     {
       "ticker": "FDS",
@@ -4638,7 +4611,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 5.0,
-      "revenue_estimate": 643570990
+      "revenue_estimate": 643387350
     },
     {
       "ticker": "GIS",
@@ -4647,7 +4620,7 @@
       "date": "2026-12-17",
       "time": "BMO",
       "eps_estimate": 0.94,
-      "revenue_estimate": 4710309070
+      "revenue_estimate": 4714309070
     },
     {
       "ticker": "LW",
@@ -4673,8 +4646,8 @@
       "sector": "Consumer Discretionary",
       "date": "2026-12-17",
       "time": "AMC",
-      "eps_estimate": 0.38,
-      "revenue_estimate": 11104993840
+      "eps_estimate": 0.39,
+      "revenue_estimate": 11110956580
     },
     {
       "ticker": "CCL",
@@ -4683,7 +4656,7 @@
       "date": "2026-12-18",
       "time": "BMO",
       "eps_estimate": 0.22,
-      "revenue_estimate": 6477056310
+      "revenue_estimate": 6471316500
     },
     {
       "ticker": "DRI",
@@ -4691,8 +4664,8 @@
       "sector": "Consumer Discretionary",
       "date": "2026-12-18",
       "time": "BMO",
-      "eps_estimate": 2.25,
-      "revenue_estimate": 3274291980
+      "eps_estimate": 2.26,
+      "revenue_estimate": 3274328340
     }
   ]
 }
