@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 12, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 13, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 07–Dec 13)
 _No earnings scheduled._
@@ -15,7 +15,7 @@ _No earnings scheduled._
 | Dec 17 | BMO | CTAS | Cintas | $1.36 |
 | Dec 17 | BMO | FDS | FactSet | $5.01 |
 | Dec 17 | BMO | GIS | General Mills | $0.93 |
-| Dec 17 | AMC | MU | Micron Technology | $38.29 |
+| Dec 17 | AMC | MU | Micron Technology | $38.32 |
 | Dec 17 | AMC | NKE | Nike, Inc. | $0.39 |
 | Dec 18 | BMO | CCL | Carnival | $0.22 |
 | Dec 18 | BMO | DRI | Darden Restaurants | $2.25 |

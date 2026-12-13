@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:22:43.955378Z",
+  "updated_at": "2026-12-13T08:22:40.333619Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -108,8 +108,8 @@
       "sector": "Information Technology",
       "date": "2026-12-17",
       "time": "AMC",
-      "eps_estimate": 38.29,
-      "revenue_estimate": 61941998650
+      "eps_estimate": 38.32,
+      "revenue_estimate": 61987453200
     },
     {
       "ticker": "NKE",
@@ -530,7 +530,7 @@
       "date": "2027-01-25",
       "time": "AMC",
       "eps_estimate": -0.05,
-      "revenue_estimate": 653946970
+      "revenue_estimate": 653926970
     },
     {
       "ticker": "BKR",
@@ -1016,7 +1016,7 @@
       "date": "2027-01-27",
       "time": "AMC",
       "eps_estimate": 0.5,
-      "revenue_estimate": 29096601230
+      "revenue_estimate": 29080147860
     },
     {
       "ticker": "TXT",
@@ -1483,7 +1483,7 @@
       "sector": "Real Estate",
       "date": "2027-02-01",
       "time": "AMC",
-      "revenue_estimate": 794511530
+      "revenue_estimate": 792691530
     },
     {
       "ticker": "DVA",
@@ -2193,7 +2193,7 @@
       "date": "2027-02-03",
       "time": "BMO",
       "eps_estimate": 0.97,
-      "revenue_estimate": 15657095650
+      "revenue_estimate": 15654270650
     },
     {
       "ticker": "VTR",
@@ -2292,7 +2292,7 @@
       "date": "2027-02-04",
       "time": "BMO",
       "eps_estimate": 3.55,
-      "revenue_estimate": 19952778200
+      "revenue_estimate": 19844100380
     },
     {
       "ticker": "CPT",
@@ -3079,7 +3079,7 @@
       "date": "2027-02-10",
       "time": "BMO",
       "eps_estimate": 0.54,
-      "revenue_estimate": 8058307640
+      "revenue_estimate": 8042720140
     },
     {
       "ticker": "TYL",
@@ -3303,7 +3303,7 @@
       "date": "2027-02-11",
       "time": "BMO",
       "eps_estimate": 3.17,
-      "revenue_estimate": 7084766890
+      "revenue_estimate": 7087998890
     },
     {
       "ticker": "PCG",
@@ -3321,7 +3321,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": 2.03,
-      "revenue_estimate": 1388457240
+      "revenue_estimate": 1388453240
     },
     {
       "ticker": "VRTX",
@@ -4582,8 +4582,8 @@
       "sector": "Information Technology",
       "date": "2026-12-17",
       "time": "AMC",
-      "eps_estimate": 38.29,
-      "revenue_estimate": 61941998650
+      "eps_estimate": 38.32,
+      "revenue_estimate": 61987453200
     },
     {
       "ticker": "NKE",
