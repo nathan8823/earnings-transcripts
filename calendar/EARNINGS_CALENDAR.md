@@ -1,10 +1,7 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 13, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 14, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
-## This Week (Dec 07–Dec 13)
-_No earnings scheduled._
-
-## Next Week (Dec 14–Dec 20)
+## This Week (Dec 14–Dec 20)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 14 | AMC | ORCL | Oracle Corporation | $1.89 |
@@ -20,10 +17,14 @@ _No earnings scheduled._
 | Dec 18 | BMO | CCL | Carnival | $0.22 |
 | Dec 18 | BMO | DRI | Darden Restaurants | $2.25 |
 
-## Later (Dec 21+)
+## Next Week (Dec 21–Dec 27)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 22 | BMO | PAYX | Paychex | $1.27 |
+
+## Later (Dec 28+)
+| Date | Time | Ticker | Company | Est. EPS |
+|------|------|--------|---------|----------|
 | Jan 06 | BMO | CAG | Conagra Brands | $0.34 |
 | Jan 06 | AMC | STZ | Constellation Brands | $2.72 |
 | Jan 07 | BMO | LW | Lamb Weston | $0.87 |
@@ -55,7 +56,7 @@ _No earnings scheduled._
 | Jan 20 | BMO | TEL | TE Connectivity | $3.31 |
 | Jan 20 | BMO | TFC | Truist Financial | $1.20 |
 | Jan 20 | BMO | TRV | Travelers Companies (The) | $9.93 |
-| Jan 21 | BMO | FCX | Freeport-McMoRan | $1.01 |
+| Jan 21 | BMO | FCX | Freeport-McMoRan | $0.98 |
 | Jan 21 | BMO | GE | GE Aerospace | $2.03 |
 | Jan 21 | BMO | HBAN | Huntington Bancshares | $0.40 |
 | Jan 21 | AMC | ISRG | Intuitive Surgical | $2.95 |
@@ -226,7 +227,7 @@ _No earnings scheduled._
 | Feb 03 | BMO | BG | Bunge Global | $3.17 |
 | Feb 03 | AMC | CCI | Crown Castle | $0.71 |
 | Feb 03 | BMO | CDW | CDW Corporation | $2.86 |
-| Feb 03 | BMO | CME | CME Group | $3.04 |
+| Feb 03 | BMO | CME | CME Group | $3.05 |
 | Feb 03 | BMO | COR | Cencora | $4.56 |
 | Feb 03 | AMC | CPAY | Corpay | $7.67 |
 | Feb 03 | BMO | CTSH | Cognizant | $1.50 |

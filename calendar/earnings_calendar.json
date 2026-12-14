@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:22:40.333619Z",
+  "updated_at": "2026-12-14T08:25:28.294565Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -430,7 +430,7 @@
       "sector": "Materials",
       "date": "2027-01-21",
       "time": "BMO",
-      "eps_estimate": 1.01,
+      "eps_estimate": 0.98,
       "revenue_estimate": 8858641770
     },
     {
@@ -494,7 +494,7 @@
       "date": "2027-01-21",
       "time": "BMO",
       "eps_estimate": 1.71,
-      "revenue_estimate": 7392774110
+      "revenue_estimate": 7289000000
     },
     {
       "ticker": "PG",
@@ -1241,7 +1241,7 @@
       "date": "2027-01-28",
       "time": "BMO",
       "eps_estimate": 1.07,
-      "revenue_estimate": 1536768300
+      "revenue_estimate": 1537068300
     },
     {
       "ticker": "NSC",
@@ -1968,8 +1968,8 @@
       "sector": "Financials",
       "date": "2027-02-03",
       "time": "BMO",
-      "eps_estimate": 3.04,
-      "revenue_estimate": 1767863980
+      "eps_estimate": 3.05,
+      "revenue_estimate": 1775263980
     },
     {
       "ticker": "COR",
@@ -2362,7 +2362,7 @@
       "date": "2027-02-04",
       "time": "BMO",
       "eps_estimate": 1.94,
-      "revenue_estimate": 2733094440
+      "revenue_estimate": 2728417280
     },
     {
       "ticker": "KKR",
@@ -2962,7 +2962,7 @@
       "date": "2027-02-10",
       "time": "AMC",
       "eps_estimate": 0.65,
-      "revenue_estimate": 1516088890
+      "revenue_estimate": 1509931000
     },
     {
       "ticker": "HST",
@@ -3177,7 +3177,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": -0.09,
-      "revenue_estimate": 1282679220
+      "revenue_estimate": 1277387560
     },
     {
       "ticker": "DDOG",
@@ -4502,8 +4502,7 @@
       "revenue_estimate": 2499575310
     }
   ],
-  "this_week": [],
-  "next_week": [
+  "this_week": [
     {
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4611,6 +4610,17 @@
       "time": "BMO",
       "eps_estimate": 2.25,
       "revenue_estimate": 3273109860
+    }
+  ],
+  "next_week": [
+    {
+      "ticker": "PAYX",
+      "company": "Paychex",
+      "sector": "Industrials",
+      "date": "2026-12-22",
+      "time": "BMO",
+      "eps_estimate": 1.27,
+      "revenue_estimate": 1621436830
     }
   ]
 }
