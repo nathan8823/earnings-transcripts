@@ -59,7 +59,7 @@ SLUG_QUARTER_RE = re.compile(r'-q([1-4])-((?:19|20)\d{2})-', re.IGNORECASE)
 # e.g. Alphabet's slug is "alphabet-googl-q3-2026-..." (GOOGL) but the pipeline
 # keys Alphabet as GOOG, so GOOGL would be filtered out and no episode ever
 # generates. Mirrors REVERSE_ALIASES on the earnings-podcasts generation side.
-SLUG_TICKER_ALIASES = {"GOOGL": "GOOG"}
+SLUG_TICKER_ALIASES = {"GOOGL": "GOOG", "MRSH": "MMC"}  # MRSH: Marsh McLennan new ticker, allowlist and shows use MMC (#732)
 
 
 class MotleyFoolScraper:
