@@ -1,17 +1,15 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 17, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 18, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 14–Dec 20)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
-| Dec 16 | BMO | JBL | Jabil | $3.82 |
-| Dec 16 | AMC | LEN | Lennar | $0.67 |
-| Dec 17 | BMO | ACN | Accenture | $3.94 |
-| Dec 17 | BMO | CTAS | Cintas | $1.36 |
-| Dec 17 | BMO | FDS | FactSet | $5.00 |
-| Dec 17 | BMO | GIS | General Mills | $0.94 |
-| Dec 17 | AMC | MU | Micron Technology | $38.44 |
-| Dec 17 | AMC | NKE | Nike, Inc. | $0.39 |
+| Dec 17 | BMO | ACN | Accenture | $3.13 |
+| Dec 17 | BMO | CTAS | Cintas | $1.35 |
+| Dec 17 | BMO | FDS | FactSet | $4.91 |
+| Dec 17 | BMO | GIS | General Mills | $0.67 |
+| Dec 17 | AMC | MU | Micron Technology | $42.25 |
+| Dec 17 | AMC | NKE | Nike, Inc. | $0.26 |
 | Dec 18 | BMO | CCL | Carnival | $0.22 |
 | Dec 18 | BMO | DRI | Darden Restaurants | $2.25 |
 
@@ -26,9 +24,9 @@
 | Jan 06 | BMO | CAG | Conagra Brands | $0.34 |
 | Jan 06 | AMC | STZ | Constellation Brands | $2.72 |
 | Jan 07 | BMO | LW | Lamb Weston | $0.87 |
-| Jan 12 | BMO | UNH | UnitedHealth Group | $2.28 |
+| Jan 12 | BMO | UNH | UnitedHealth Group | $2.37 |
 | Jan 13 | BMO | DAL | Delta Air Lines | $1.43 |
-| Jan 14 | BMO | BLK | BlackRock | $15.43 |
+| Jan 14 | BMO | BLK | BlackRock | $15.28 |
 | Jan 14 | BMO | C | Citigroup | $2.26 |
 | Jan 14 | BMO | JPM | JPMorgan Chase | $5.81 |
 | Jan 14 | BMO | MS | Morgan Stanley | $2.90 |
@@ -40,7 +38,6 @@
 | Jan 15 | BMO | PNC | PNC Financial Services | $5.09 |
 | Jan 15 | BMO | STT | State Street Corporation | $3.62 |
 | Jan 15 | BMO | USB | U.S. Bancorp | $1.41 |
-| Jan 19 | AMC | COF | Capital One | $4.87 |
 | Jan 19 | BMO | DHI | D. R. Horton | $1.29 |
 | Jan 19 | BMO | FAST | Fastenal | $0.31 |
 | Jan 19 | BMO | FITB | Fifth Third Bancorp | $1.22 |
@@ -66,17 +63,17 @@
 | Jan 22 | BMO | SLB | Schlumberger | $0.74 |
 | Jan 25 | AMC | ARE | Alexandria Real Estate Equities | $-0.05 |
 | Jan 25 | AMC | BKR | Baker Hughes | $0.68 |
-| Jan 25 | AMC | BRO | Brown & Brown | $0.88 |
-| Jan 25 | AMC | NUE | Nucor | $6.17 |
+| Jan 25 | AMC | BRO | Brown & Brown | $0.87 |
 | Jan 25 | AMC | WRB | W. R. Berkley Corporation | $1.20 |
 | Jan 26 | BMO | BA | Boeing | $-0.77 |
 | Jan 26 | AMC | BXP | BXP, Inc. | $0.54 |
+| Jan 26 | AMC | COF | Capital One | $4.87 |
 | Jan 26 | AMC | FFIV | F5, Inc. | $4.32 |
 | Jan 26 | BMO | GLW | Corning Inc. | $0.98 |
 | Jan 26 | BMO | HAL | Halliburton | $0.64 |
 | Jan 26 | BMO | HCA | HCA Healthcare | $8.21 |
 | Jan 26 | AMC | IBKR | Interactive Brokers | $0.73 |
-| Jan 26 | BMO | IVZ | Invesco | $0.77 |
+| Jan 26 | BMO | IVZ | Invesco | $0.76 |
 | Jan 26 | BMO | JNJ | Johnson & Johnson | $2.42 |
 | Jan 26 | BMO | LMT | Lockheed Martin | $8.34 |
 | Jan 26 | BMO | MSCI | MSCI Inc. | $5.10 |
@@ -111,12 +108,13 @@
 | Jan 27 | AMC | MSFT | Microsoft | $4.85 |
 | Jan 27 | BMO | NEE | NextEra Energy | $0.56 |
 | Jan 27 | AMC | NOW | ServiceNow | $1.07 |
+| Jan 27 | AMC | NUE | Nucor | $6.44 |
 | Jan 27 | BMO | NVR | NVR, Inc. | $96.40 |
 | Jan 27 | BMO | OTIS | Otis Worldwide | $1.09 |
 | Jan 27 | BMO | PGR | Progressive Corporation | $4.01 |
 | Jan 27 | AMC | RJF | Raymond James Financial | $3.31 |
 | Jan 27 | AMC | SBUX | Starbucks | $0.75 |
-| Jan 27 | AMC | STLD | Steel Dynamics | $5.94 |
+| Jan 27 | AMC | STLD | Steel Dynamics | $5.74 |
 | Jan 27 | BMO | T | AT&T | $0.54 |
 | Jan 27 | AMC | TER | Teradyne | $2.13 |
 | Jan 27 | AMC | TSLA | Tesla, Inc. | $0.51 |
@@ -147,7 +145,6 @@
 | Jan 28 | BMO | NSC | Norfolk Southern | $3.28 |
 | Jan 28 | BMO | PH | Parker Hannifin | $8.88 |
 | Jan 28 | BMO | PHM | PulteGroup | $2.51 |
-| Jan 28 | BMO | REGN | Regeneron Pharmaceuticals | $25.68 |
 | Jan 28 | AMC | RMD | ResMed | $2.99 |
 | Jan 28 | AMC | SYK | Stryker Corporation | $5.03 |
 | Jan 28 | BMO | TMO | Thermo Fisher Scientific | $7.12 |
@@ -155,10 +152,10 @@
 | Jan 28 | BMO | TSCO | Tractor Supply | $0.40 |
 | Jan 28 | BMO | TT | Trane Technologies | $3.49 |
 | Jan 28 | BMO | VLO | Valero Energy | $17.69 |
-| Jan 28 | BMO | VZ | Verizon | $1.15 |
+| Jan 28 | BMO | VZ | Verizon | $1.16 |
 | Jan 28 | AMC | WDC | Western Digital | $5.87 |
 | Jan 28 | AMC | WY | Weyerhaeuser | $-0.08 |
-| Jan 29 | BMO | AON | Aon plc | $4.75 |
+| Jan 29 | BMO | AON | Aon plc | $4.76 |
 | Jan 29 | BMO | APD | Air Products | $3.44 |
 | Jan 29 | BMO | AXP | American Express | $4.28 |
 | Jan 29 | BMO | BEN | Franklin Resources | $0.75 |
@@ -167,6 +164,7 @@
 | Jan 29 | BMO | CL | Colgate-Palmolive | $0.98 |
 | Jan 29 | BMO | CVX | Chevron Corporation | $5.50 |
 | Jan 29 | BMO | LYB | LyondellBasell | $1.34 |
+| Jan 29 | BMO | REGN | Regeneron Pharmaceuticals | $25.68 |
 | Jan 29 | BMO | XOM | ExxonMobil | $3.96 |
 | Feb 01 | BMO | APTV | Aptiv | $1.48 |
 | Feb 01 | BMO | DIS | Walt Disney Company (The) | $2.08 |
@@ -183,6 +181,7 @@
 | Feb 02 | BMO | AME | Ametek | $2.31 |
 | Feb 02 | AMC | AMGN | Amgen | $5.61 |
 | Feb 02 | BMO | BALL | Ball Corporation | $0.92 |
+| Feb 02 | BMO | BMY | Bristol Myers Squibb | $1.50 |
 | Feb 02 | BMO | BR | Broadridge Financial Solutions | $1.58 |
 | Feb 02 | BMO | CAT | Caterpillar Inc. | $6.48 |
 | Feb 02 | AMC | CB | Chubb Limited | $7.31 |
@@ -219,7 +218,7 @@
 | Feb 03 | BMO | ABBV | AbbVie | $3.88 |
 | Feb 03 | AMC | AFL | Aflac | $1.77 |
 | Feb 03 | AMC | ALGN | Align Technology | $3.05 |
-| Feb 03 | AMC | ALL | Allstate | $9.72 |
+| Feb 03 | AMC | ALL | Allstate | $10.00 |
 | Feb 03 | AMC | ATO | Atmos Energy | $2.59 |
 | Feb 03 | BMO | AVY | Avery Dennison | $2.41 |
 | Feb 03 | BMO | BG | Bunge Global | $3.17 |
@@ -249,14 +248,13 @@
 | Feb 03 | AMC | QCOM | Qualcomm | $2.25 |
 | Feb 03 | AMC | STE | Steris | $2.79 |
 | Feb 03 | BMO | SWK | Stanley Black & Decker | $1.46 |
-| Feb 03 | BMO | TROW | T. Rowe Price | $2.31 |
+| Feb 03 | BMO | TROW | T. Rowe Price | $2.30 |
 | Feb 03 | BMO | UBER | Uber | $0.97 |
 | Feb 03 | AMC | VTR | Ventas | $0.12 |
 | Feb 03 | BMO | YUM | Yum! Brands | $1.72 |
 | Feb 04 | AMC | AMZN | Amazon | $2.49 |
 | Feb 04 | BMO | ARES | Ares Management | $1.82 |
 | Feb 04 | BMO | BIIB | Biogen | $2.76 |
-| Feb 04 | BMO | BMY | Bristol Myers Squibb | $1.50 |
 | Feb 04 | BMO | CAH | Cardinal Health | $3.09 |
 | Feb 04 | BMO | CARR | Carrier Global | $0.56 |
 | Feb 04 | BMO | CI | Cigna | $7.11 |
@@ -270,7 +268,7 @@
 | Feb 04 | AMC | GEN | Gen Digital | $0.74 |
 | Feb 04 | BMO | HII | Huntington Ingalls Industries | $5.25 |
 | Feb 04 | BMO | HSY | Hershey Company (The) | $1.79 |
-| Feb 04 | BMO | ICE | Intercontinental Exchange | $1.93 |
+| Feb 04 | BMO | ICE | Intercontinental Exchange | $1.94 |
 | Feb 04 | BMO | KKR | KKR & Co. | $3.61 |
 | Feb 04 | BMO | KVUE | Kenvue | $0.27 |
 | Feb 04 | BMO | LIN | Linde plc | $4.49 |
@@ -283,7 +281,7 @@
 | Feb 04 | BMO | PM | Philip Morris International | $1.81 |
 | Feb 04 | AMC | REG | Regency Centers | $0.63 |
 | Feb 04 | BMO | RL | Ralph Lauren Corporation | $6.88 |
-| Feb 04 | BMO | ROK | Rockwell Automation | $3.01 |
+| Feb 04 | BMO | ROK | Rockwell Automation | $3.02 |
 | Feb 04 | BMO | SNA | Snap-on | $4.96 |
 | Feb 04 | BMO | TPR | Tapestry, Inc. | $3.07 |
 | Feb 04 | AMC | VRSN | Verisign | $2.43 |
@@ -317,13 +315,13 @@
 | Feb 09 | BMO | MAS | Masco | $0.85 |
 | Feb 09 | AMC | MSI | Motorola Solutions | $5.50 |
 | Feb 09 | AMC | PTC | PTC Inc. | $2.04 |
-| Feb 09 | BMO | SPGI | S&P Global | $3.98 |
+| Feb 09 | BMO | SPGI | S&P Global | $3.97 |
 | Feb 09 | AMC | TECH | Bio-Techne | $0.46 |
 | Feb 09 | BMO | TRMB | Trimble Inc. | $1.16 |
 | Feb 09 | AMC | TTWO | Take-Two Interactive | $5.35 |
 | Feb 09 | AMC | WELL | Welltower | — |
 | Feb 09 | AMC | WMB | Williams Companies | $0.60 |
-| Feb 09 | BMO | XYL | Xylem Inc. | $1.43 |
+| Feb 09 | BMO | XYL | Xylem Inc. | $1.42 |
 | Feb 09 | BMO | ZBRA | Zebra Technologies | $5.28 |
 | Feb 10 | AMC | AEE | Ameren | $0.65 |
 | Feb 10 | AMC | AIG | American International Group | $2.07 |
@@ -344,11 +342,11 @@
 | Feb 10 | AMC | MET | MetLife | $2.64 |
 | Feb 10 | BMO | MLM | Martin Marietta Materials | $3.05 |
 | Feb 10 | BMO | NI | NiSource | $0.58 |
-| Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.77 |
+| Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.78 |
 | Feb 10 | AMC | PAYC | Paycom | $3.77 |
 | Feb 10 | BMO | PEP | PepsiCo | $2.24 |
 | Feb 10 | AMC | ROL | Rollins, Inc. | $0.25 |
-| Feb 10 | AMC | SNDK | Sandisk | $7.14 |
+| Feb 10 | AMC | SNDK | Sandisk | $7.12 |
 | Feb 10 | BMO | SW | Smurfit Westrock | $0.54 |
 | Feb 10 | AMC | TYL | Tyler Technologies | $3.42 |
 | Feb 10 | AMC | UDR | UDR, Inc. | — |
@@ -376,7 +374,7 @@
 | Feb 11 | BMO | IRM | Iron Mountain | $0.69 |
 | Feb 11 | BMO | MCD | McDonald's | $3.18 |
 | Feb 11 | BMO | PCG | PG&E Corporation | $0.40 |
-| Feb 11 | AMC | PSA | Public Storage | $2.06 |
+| Feb 11 | AMC | PSA | Public Storage | $2.08 |
 | Feb 11 | AMC | VRTX | Vertex Pharmaceuticals | $4.10 |
 | Feb 11 | AMC | WYNN | Wynn Resorts | $0.89 |
 | Feb 11 | BMO | ZTS | Zoetis | $1.19 |
@@ -403,9 +401,9 @@
 | Feb 17 | BMO | GRMN | Garmin | $3.13 |
 | Feb 17 | AMC | INVH | Invitation Homes | $0.14 |
 | Feb 17 | BMO | MCO | Moody's Corporation | $3.58 |
-| Feb 17 | AMC | NDSN | Nordson Corporation | $2.67 |
+| Feb 17 | AMC | NDSN | Nordson Corporation | $2.77 |
 | Feb 17 | AMC | OMC | Omnicom Group | $2.99 |
-| Feb 17 | AMC | OXY | Occidental Petroleum | $1.90 |
+| Feb 17 | AMC | OXY | Occidental Petroleum | $1.89 |
 | Feb 17 | BMO | PODD | Insulet Corporation | $1.76 |
 | Feb 17 | BMO | TAP | Molson Coors Beverage Company | $0.79 |
 | Feb 17 | AMC | TPL | Texas Pacific Land Corporation | — |
@@ -440,7 +438,7 @@
 | Feb 23 | AMC | EOG | EOG Resources | $5.37 |
 | Feb 23 | AMC | EQT | EQT Corporation | $0.61 |
 | Feb 23 | BMO | FIS | Fidelity National Information Services | $1.41 |
-| Feb 23 | AMC | FSLR | First Solar | $5.22 |
+| Feb 23 | AMC | FSLR | First Solar | $5.11 |
 | Feb 23 | BMO | HD | Home Depot (The) | $2.77 |
 | Feb 23 | AMC | HPQ | HP Inc. | $0.71 |
 | Feb 23 | BMO | HSIC | Henry Schein | $1.40 |
@@ -455,7 +453,7 @@
 | Feb 24 | AMC | APA | APA Corporation | $2.01 |
 | Feb 24 | AMC | AXON | Axon Enterprise | $1.95 |
 | Feb 24 | AMC | BKNG | Booking Holdings | $2.12 |
-| Feb 24 | BMO | CEG | Constellation Energy | $2.44 |
+| Feb 24 | BMO | CEG | Constellation Energy | $2.43 |
 | Feb 24 | AMC | CRM | Salesforce | $3.43 |
 | Feb 24 | AMC | EBAY | eBay Inc. | $1.51 |
 | Feb 24 | BMO | LOW | Lowe's | $1.73 |
@@ -468,7 +466,7 @@
 | Feb 24 | AMC | UHS | Universal Health Services | $5.59 |
 | Feb 24 | AMC | VICI | Vici Properties | $0.73 |
 | Feb 25 | AMC | ADSK | Autodesk | $3.24 |
-| Feb 25 | AMC | DELL | Dell Technologies | $8.59 |
+| Feb 25 | AMC | DELL | Dell Technologies | $8.58 |
 | Feb 25 | BMO | EME | Emcor | $9.50 |
 | Feb 25 | AMC | GDDY | GoDaddy | $2.66 |
 | Feb 25 | BMO | HRL | Hormel Foods | $0.30 |
@@ -480,9 +478,9 @@
 | Feb 25 | BMO | SJM | J.M. Smucker Company (The) | $2.29 |
 | Feb 25 | BMO | SO | Southern Company | $0.34 |
 | Feb 25 | AMC | SOLV | Solventum | $1.77 |
-| Feb 25 | BMO | SRE | Sempra | $1.16 |
+| Feb 25 | BMO | SRE | Sempra | $1.17 |
 | Feb 25 | AMC | TTD | Trade Desk (The) | $0.41 |
-| Feb 25 | BMO | VST | Vistra Corp. | $2.02 |
+| Feb 25 | BMO | VST | Vistra Corp. | $2.07 |
 | Feb 25 | BMO | VTRS | Viatris | $0.60 |
 | Mar 01 | AMC | AES | AES Corporation | $0.59 |
 | Mar 01 | BMO | BRK-B | Berkshire Hathaway | $5.44 |
@@ -505,9 +503,11 @@
 | Mar 11 | AMC | COO | Cooper Companies (The) | $1.02 |
 | Mar 11 | BMO | CPB | Campbell's Company (The) | $0.42 |
 | Mar 11 | BMO | DG | Dollar General | $2.00 |
+| Mar 11 | AMC | LEN | Lennar | $0.84 |
 | Mar 11 | AMC | ORCL | Oracle Corporation | $2.07 |
 | Mar 11 | AMC | ULTA | Ulta Beauty | $9.09 |
 | Mar 15 | BMO | DLTR | Dollar Tree | $2.59 |
 | Mar 16 | AMC | LULU | Lululemon Athletica | $3.40 |
+| Mar 17 | BMO | JBL | Jabil | $4.97 |
 | Mar 17 | BMO | WSM | Williams-Sonoma, Inc. | $3.26 |
 
