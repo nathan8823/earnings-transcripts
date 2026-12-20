@@ -152,6 +152,20 @@ class MotleyFoolScraper:
         print(f"Total transcript URLs found: {len(transcripts)}")
         return transcripts
 
+    @staticmethod
+    def _extract_company(title: str, ticker: str) -> str:
+        """Company name = the title text before the ticker.
+
+        The old pattern r'^(.+?)\s*\(?[A-Z]{1,5}\)?' let [A-Z]{1,5} match inside
+        the name, so "NIKE (NKE) Q2 ..." gave "N" and "IBM (IBM)" gave "I".
+        """
+        if ticker and ticker != "UNKNOWN":
+            m = re.search(r'^(.+?)\s*\(?\b' + re.escape(ticker) + r'\b\)?', title)
+            if m:
+                return m.group(1).strip()
+        m = re.search(r'^(.+?)\s*\(([A-Z][A-Z.\-]{0,5})\)', title)
+        return m.group(1).strip() if m else ""
+
     def _extract_ticker_from_slug(self, slug: str) -> str:
         """
         Extract ticker symbol from a URL slug.
@@ -292,8 +306,7 @@ class MotleyFoolScraper:
                     ticker = url_ticker.group(1).upper() if url_ticker else "UNKNOWN"
 
             # Extract company name (before the ticker)
-            company_match = re.search(r'^(.+?)\s*\(?[A-Z]{1,5}\)?', title)
-            company = company_match.group(1).strip() if company_match else ""
+            company = self._extract_company(title, ticker)
 
             # Quarter/year extracted after transcript parsing (needs body for fallback)
 
