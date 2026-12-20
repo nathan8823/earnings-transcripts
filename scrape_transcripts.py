@@ -154,7 +154,7 @@ class MotleyFoolScraper:
 
     @staticmethod
     def _extract_company(title: str, ticker: str) -> str:
-        """Company name = the title text before the ticker.
+        r"""Company name = the title text before the ticker.
 
         The old pattern r'^(.+?)\s*\(?[A-Z]{1,5}\)?' let [A-Z]{1,5} match inside
         the name, so "NIKE (NKE) Q2 ..." gave "N" and "IBM (IBM)" gave "I".
