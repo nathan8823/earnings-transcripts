@@ -1,15 +1,15 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 20, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 21, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
-## This Week (Dec 14–Dec 20)
-_No earnings scheduled._
-
-## Next Week (Dec 21–Dec 27)
+## This Week (Dec 21–Dec 27)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Dec 22 | BMO | PAYX | Paychex | $1.28 |
 
-## Later (Dec 28+)
+## Next Week (Dec 28–Jan 03)
+_No earnings scheduled._
+
+## Later (Jan 04+)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Jan 06 | BMO | CAG | Conagra Brands | $0.34 |
@@ -94,15 +94,15 @@ _No earnings scheduled._
 | Jan 27 | AMC | KMI | Kinder Morgan | $0.38 |
 | Jan 27 | AMC | LRCX | Lam Research | $2.35 |
 | Jan 27 | AMC | LUV | Southwest Airlines | $0.73 |
-| Jan 27 | AMC | LVS | Las Vegas Sands | $0.72 |
+| Jan 27 | AMC | LVS | Las Vegas Sands | $0.71 |
 | Jan 27 | AMC | META | Meta Platforms | $8.72 |
 | Jan 27 | AMC | MSFT | Microsoft | $4.85 |
 | Jan 27 | BMO | NEE | NextEra Energy | $0.56 |
 | Jan 27 | AMC | NOW | ServiceNow | $1.07 |
-| Jan 27 | AMC | NUE | Nucor | $6.49 |
+| Jan 27 | AMC | NUE | Nucor | $6.46 |
 | Jan 27 | BMO | NVR | NVR, Inc. | $96.40 |
 | Jan 27 | BMO | OTIS | Otis Worldwide | $1.09 |
-| Jan 27 | BMO | PGR | Progressive Corporation | $4.00 |
+| Jan 27 | BMO | PGR | Progressive Corporation | $4.01 |
 | Jan 27 | AMC | RJF | Raymond James Financial | $3.27 |
 | Jan 27 | AMC | SBUX | Starbucks | $0.75 |
 | Jan 27 | AMC | STLD | Steel Dynamics | $5.75 |
@@ -154,7 +154,7 @@ _No earnings scheduled._
 | Jan 29 | BMO | CHTR | Charter Communications | $9.03 |
 | Jan 29 | BMO | CL | Colgate-Palmolive | $0.98 |
 | Jan 29 | BMO | CVX | Chevron Corporation | $5.50 |
-| Jan 29 | BMO | LYB | LyondellBasell | $1.34 |
+| Jan 29 | BMO | LYB | LyondellBasell | $1.19 |
 | Jan 29 | BMO | REGN | Regeneron Pharmaceuticals | $25.68 |
 | Jan 29 | BMO | XOM | ExxonMobil | $3.96 |
 | Feb 01 | BMO | APTV | Aptiv | $1.48 |
@@ -197,19 +197,19 @@ _No earnings scheduled._
 | Feb 02 | BMO | PCAR | Paccar | $1.68 |
 | Feb 02 | BMO | PFE | Pfizer | $0.67 |
 | Feb 02 | BMO | PNR | Pentair | $1.16 |
-| Feb 02 | AMC | PRU | Prudential Financial | $3.01 |
+| Feb 02 | AMC | PRU | Prudential Financial | $3.00 |
 | Feb 02 | BMO | PSX | Phillips 66 | $10.00 |
 | Feb 02 | BMO | PYPL | PayPal | $1.43 |
 | Feb 02 | AMC | SMCI | Supermicro | $1.78 |
 | Feb 02 | AMC | SWKS | Skyworks Solutions | $1.25 |
-| Feb 02 | BMO | SYY | Sysco | $1.04 |
+| Feb 02 | BMO | SYY | Sysco | $1.06 |
 | Feb 02 | BMO | TDG | TransDigm Group | $9.69 |
 | Feb 02 | AMC | VLTO | Veralto | $1.14 |
 | Feb 02 | BMO | WEC | WEC Energy Group | $1.12 |
 | Feb 03 | BMO | ABBV | AbbVie | $3.88 |
 | Feb 03 | AMC | AFL | Aflac | $1.77 |
 | Feb 03 | AMC | ALGN | Align Technology | $3.05 |
-| Feb 03 | AMC | ALL | Allstate | $10.19 |
+| Feb 03 | AMC | ALL | Allstate | $10.25 |
 | Feb 03 | AMC | ATO | Atmos Energy | $2.59 |
 | Feb 03 | BMO | AVY | Avery Dennison | $2.41 |
 | Feb 03 | BMO | BG | Bunge Global | $3.17 |
@@ -264,7 +264,7 @@ _No earnings scheduled._
 | Feb 04 | BMO | KVUE | Kenvue | $0.27 |
 | Feb 04 | BMO | LIN | Linde plc | $4.49 |
 | Feb 04 | AMC | MCHP | Microchip Technology | $0.92 |
-| Feb 04 | AMC | MGM | MGM Resorts | $0.43 |
+| Feb 04 | AMC | MGM | MGM Resorts | $0.42 |
 | Feb 04 | AMC | MPWR | Monolithic Power Systems | $9.42 |
 | Feb 04 | AMC | MTD | Mettler Toledo | $14.91 |
 | Feb 04 | AMC | NWS | News Corp(Class B) | $0.46 |
@@ -309,7 +309,7 @@ _No earnings scheduled._
 | Feb 09 | BMO | SPGI | S&P Global | $3.97 |
 | Feb 09 | AMC | TECH | Bio-Techne | $0.46 |
 | Feb 09 | BMO | TRMB | Trimble Inc. | $1.16 |
-| Feb 09 | AMC | TTWO | Take-Two Interactive | $5.35 |
+| Feb 09 | AMC | TTWO | Take-Two Interactive | $5.43 |
 | Feb 09 | AMC | WELL | Welltower | — |
 | Feb 09 | AMC | WMB | Williams Companies | $0.60 |
 | Feb 09 | BMO | XYL | Xylem Inc. | $1.43 |
@@ -366,7 +366,7 @@ _No earnings scheduled._
 | Feb 11 | BMO | PCG | PG&E Corporation | $0.40 |
 | Feb 11 | AMC | PSA | Public Storage | $2.08 |
 | Feb 11 | AMC | VRTX | Vertex Pharmaceuticals | $4.10 |
-| Feb 11 | AMC | WYNN | Wynn Resorts | $0.89 |
+| Feb 11 | AMC | WYNN | Wynn Resorts | $0.88 |
 | Feb 11 | BMO | ZTS | Zoetis | $1.19 |
 | Feb 12 | BMO | MRNA | Moderna | $-2.20 |
 | Feb 16 | BMO | ALLE | Allegion | $2.32 |
@@ -501,7 +501,7 @@ _No earnings scheduled._
 | Mar 16 | AMC | LULU | Lululemon Athletica | $3.40 |
 | Mar 17 | BMO | JBL | Jabil | $5.16 |
 | Mar 17 | BMO | WSM | Williams-Sonoma, Inc. | $3.26 |
-| Mar 18 | BMO | ACN | Accenture | $2.92 |
+| Mar 18 | BMO | ACN | Accenture | $2.93 |
 | Mar 24 | BMO | CTAS | Cintas | $1.35 |
 | Mar 24 | BMO | GIS | General Mills | $0.58 |
 | Mar 24 | AMC | MU | Micron Technology | $43.59 |
