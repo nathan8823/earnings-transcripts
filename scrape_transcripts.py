@@ -501,7 +501,7 @@ class MotleyFoolScraper:
         return saved
 
     def run(self, limit: int = 10, tickers: list[str] = None,
-            dry_run: bool = False, sources: tuple = ("fool", "marketbeat")) -> list[str]:
+            dry_run: bool = False, sources: tuple = ("fool",)) -> list[str]:
         """
         Main scraping loop. Runs the Motley Fool pass, then the MarketBeat
         fallback pass for any reported-but-missing covered tickers. Sources are
@@ -526,6 +526,10 @@ class MotleyFoolScraper:
 
         if "marketbeat" in sources:
             saved_files += self.fallback_for_gaps(tickers, dry_run=dry_run, limit=limit)
+        else:
+            print("MarketBeat fallback retired: the site answers every automated request with a "
+                  "Cloudflare challenge (403) since 2026-10-08 (earnings-podcasts #673). "
+                  "Fool is the only source; --source both still tries MarketBeat.")
 
         print(f"\nScraping complete. Saved {len(saved_files)} new transcripts.")
         return saved_files
@@ -582,8 +586,11 @@ def main():
         description="Earnings transcript scraper (Motley Fool + MarketBeat fallback)")
     parser.add_argument("--ticker", action="append",
                         help="Limit to ticker(s); repeatable. Overrides $TICKERS.")
+    # Default is "fool" since 2026-12-22: MarketBeat blocks automated access
+    # (Cloudflare challenge, 403 on every page since 2026-10-08, #673). The
+    # module and its parser tests stay, in case access comes back.
     parser.add_argument("--source", choices=["fool", "marketbeat", "both"],
-                        default="both", help="Which source(s) to run")
+                        default="fool", help="Which source(s) to run (MarketBeat retired, #673)")
     parser.add_argument("--dry-run", action="store_true",
                         help="Discover/gate/dedup but never write files")
     parser.add_argument("--limit", type=int,
