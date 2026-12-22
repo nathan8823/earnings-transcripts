@@ -60,6 +60,11 @@ SLUG_QUARTER_RE = re.compile(r'-q([1-4])-((?:19|20)\d{2})-', re.IGNORECASE)
 # keys Alphabet as GOOG, so GOOGL would be filtered out and no episode ever
 # generates. Mirrors REVERSE_ALIASES on the earnings-podcasts generation side.
 SLUG_TICKER_ALIASES = {"GOOGL": "GOOG", "MRSH": "MMC"}  # MRSH: Marsh McLennan new ticker, allowlist and shows use MMC (#732)
+# Tickers renamed for the SAVED transcript too (the page title says "(MRSH)",
+# but the shows, pages and groups key Marsh McLennan as MMC, #732). GOOGL is
+# deliberately not here: Alphabet files stay GOOGL_ and the podcast side maps
+# GOOGL -> GOOG (REVERSE_ALIASES), while the website keys it as GOOGL.
+SAVE_TICKER_ALIASES = {"MRSH": "MMC"}
 
 
 class MotleyFoolScraper:
@@ -307,6 +312,7 @@ class MotleyFoolScraper:
 
             # Extract company name (before the ticker)
             company = self._extract_company(title, ticker)
+            ticker = SAVE_TICKER_ALIASES.get(ticker, ticker)
 
             # Quarter/year extracted after transcript parsing (needs body for fallback)
 
