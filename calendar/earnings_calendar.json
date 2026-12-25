@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:21:29.081078Z",
+  "updated_at": "2026-12-25T08:19:54.296024Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -205,7 +205,7 @@
       "sector": "Financials",
       "date": "2027-01-19",
       "time": "BMO",
-      "eps_estimate": 15.32,
+      "eps_estimate": 15.26,
       "revenue_estimate": 17418614400
     },
     {
@@ -557,7 +557,7 @@
       "date": "2027-01-26",
       "time": "BMO",
       "eps_estimate": 3.56,
-      "revenue_estimate": 4664749110
+      "revenue_estimate": 4664249110
     },
     {
       "ticker": "ROP",
@@ -674,7 +674,7 @@
       "date": "2027-01-27",
       "time": "BMO",
       "eps_estimate": 1.63,
-      "revenue_estimate": 4850101650
+      "revenue_estimate": 4857621000
     },
     {
       "ticker": "DHR",
@@ -691,8 +691,8 @@
       "sector": "Information Technology",
       "date": "2027-01-27",
       "time": "AMC",
-      "eps_estimate": 9.59,
-      "revenue_estimate": 609567690
+      "eps_estimate": 9.57,
+      "revenue_estimate": 609090130
     },
     {
       "ticker": "GD",
@@ -1195,8 +1195,8 @@
       "sector": "Energy",
       "date": "2027-01-28",
       "time": "BMO",
-      "eps_estimate": 17.52,
-      "revenue_estimate": 42079635790
+      "eps_estimate": 17.12,
+      "revenue_estimate": 41442791350
     },
     {
       "ticker": "VZ",
@@ -2836,7 +2836,7 @@
       "date": "2027-02-10",
       "time": "AMC",
       "eps_estimate": 0.55,
-      "revenue_estimate": 1495954630
+      "revenue_estimate": 1492165160
     },
     {
       "ticker": "HST",
@@ -3312,7 +3312,7 @@
       "date": "2027-02-16",
       "time": "AMC",
       "eps_estimate": 1.77,
-      "revenue_estimate": 4379240640
+      "revenue_estimate": 4378349470
     },
     {
       "ticker": "VMC",
@@ -3887,7 +3887,7 @@
       "date": "2027-02-24",
       "time": "AMC",
       "eps_estimate": 1.95,
-      "revenue_estimate": 1005011370
+      "revenue_estimate": 1004490680
     },
     {
       "ticker": "BKNG",
@@ -4193,7 +4193,7 @@
       "date": "2027-03-01",
       "time": "BMO",
       "eps_estimate": -0.11,
-      "revenue_estimate": 2184068820
+      "revenue_estimate": 2184174090
     },
     {
       "ticker": "SBAC",
@@ -4481,7 +4481,7 @@
       "date": "2027-03-29",
       "time": "BMO",
       "eps_estimate": 0.08,
-      "revenue_estimate": 6091809170
+      "revenue_estimate": 6083859740
     },
     {
       "ticker": "FDS",

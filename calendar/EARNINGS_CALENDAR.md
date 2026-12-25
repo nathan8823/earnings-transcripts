@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 24, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 25, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 21–Dec 27)
 _No earnings scheduled._
@@ -29,7 +29,7 @@ _No earnings scheduled._
 | Jan 19 | BMO | DHI | D. R. Horton | $1.29 |
 | Jan 19 | BMO | FAST | Fastenal | $0.31 |
 | Jan 19 | BMO | FITB | Fifth Third Bancorp | $1.23 |
-| Jan 19 | BMO | GS | Goldman Sachs | $15.32 |
+| Jan 19 | BMO | GS | Goldman Sachs | $15.26 |
 | Jan 19 | AMC | JBHT | J.B. Hunt | $2.04 |
 | Jan 19 | BMO | MMM | 3M | $2.03 |
 | Jan 19 | BMO | MTB | M&T Bank | $4.99 |
@@ -83,7 +83,7 @@ _No earnings scheduled._
 | Jan 27 | BMO | APH | Amphenol | $0.83 |
 | Jan 27 | BMO | CHRW | C.H. Robinson | $1.63 |
 | Jan 27 | BMO | DHR | Danaher Corporation | $2.48 |
-| Jan 27 | AMC | FICO | Fair Isaac | $9.59 |
+| Jan 27 | AMC | FICO | Fair Isaac | $9.57 |
 | Jan 27 | BMO | GD | General Dynamics | $4.57 |
 | Jan 27 | BMO | GEV | GE Vernova | $7.02 |
 | Jan 27 | BMO | GLW | Corning Inc. | $0.98 |
@@ -139,7 +139,7 @@ _No earnings scheduled._
 | Jan 28 | AMC | TMUS | T-Mobile US | $2.58 |
 | Jan 28 | BMO | TSCO | Tractor Supply | $0.40 |
 | Jan 28 | BMO | TT | Trane Technologies | $3.49 |
-| Jan 28 | BMO | VLO | Valero Energy | $17.52 |
+| Jan 28 | BMO | VLO | Valero Energy | $17.12 |
 | Jan 28 | BMO | VZ | Verizon | $1.16 |
 | Jan 28 | AMC | WDC | Western Digital | $5.87 |
 | Jan 28 | AMC | WY | Weyerhaeuser | $-0.09 |
