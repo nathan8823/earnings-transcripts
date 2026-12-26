@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:19:54.296024Z",
+  "updated_at": "2026-12-26T08:18:47.869773Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -1635,8 +1635,8 @@
       "sector": "Energy",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 18.61,
-      "revenue_estimate": 43058235780
+      "eps_estimate": 18.64,
+      "revenue_estimate": 42914987990
     },
     {
       "ticker": "MRK",

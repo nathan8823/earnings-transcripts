@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 25, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 26, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 21–Dec 27)
 _No earnings scheduled._
@@ -188,7 +188,7 @@ _No earnings scheduled._
 | Feb 02 | AMC | JKHY | Jack Henry & Associates | $1.74 |
 | Feb 02 | BMO | KMB | Kimberly-Clark | $1.53 |
 | Feb 02 | AMC | MDLZ | Mondelez International | $0.88 |
-| Feb 02 | BMO | MPC | Marathon Petroleum | $18.61 |
+| Feb 02 | BMO | MPC | Marathon Petroleum | $18.64 |
 | Feb 02 | BMO | MRK | Merck & Co. | $1.75 |
 | Feb 02 | AMC | MTCH | Match Group | $0.97 |
 | Feb 02 | BMO | PCAR | Paccar | $1.68 |
