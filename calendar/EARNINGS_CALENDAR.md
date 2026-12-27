@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 26, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 27, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 21–Dec 27)
 _No earnings scheduled._
