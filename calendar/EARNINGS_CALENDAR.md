@@ -1,18 +1,19 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 27, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 28, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
-## This Week (Dec 21–Dec 27)
+## This Week (Dec 28–Jan 03)
 _No earnings scheduled._
 
-## Next Week (Dec 28–Jan 03)
-_No earnings scheduled._
-
-## Later (Jan 04+)
+## Next Week (Jan 04–Jan 10)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
 | Jan 06 | BMO | CAG | Conagra Brands | $0.34 |
 | Jan 06 | AMC | STZ | Constellation Brands | $2.72 |
 | Jan 07 | BMO | LW | Lamb Weston | $0.87 |
+
+## Later (Jan 11+)
+| Date | Time | Ticker | Company | Est. EPS |
+|------|------|--------|---------|----------|
 | Jan 12 | BMO | DAL | Delta Air Lines | $1.39 |
 | Jan 14 | BMO | BLK | BlackRock | $15.28 |
 | Jan 14 | BMO | C | Citigroup | $2.23 |

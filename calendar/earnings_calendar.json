@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:19:25.948662Z",
+  "updated_at": "2026-12-28T08:22:31.399842Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -4503,5 +4503,33 @@
     }
   ],
   "this_week": [],
-  "next_week": []
+  "next_week": [
+    {
+      "ticker": "CAG",
+      "company": "Conagra Brands",
+      "sector": "Consumer Staples",
+      "date": "2027-01-06",
+      "time": "BMO",
+      "eps_estimate": 0.34,
+      "revenue_estimate": 2923703620
+    },
+    {
+      "ticker": "STZ",
+      "company": "Constellation Brands",
+      "sector": "Consumer Staples",
+      "date": "2027-01-06",
+      "time": "AMC",
+      "eps_estimate": 2.72,
+      "revenue_estimate": 2179684300
+    },
+    {
+      "ticker": "LW",
+      "company": "Lamb Weston",
+      "sector": "Consumer Staples",
+      "date": "2027-01-07",
+      "time": "BMO",
+      "eps_estimate": 0.87,
+      "revenue_estimate": 1643354790
+    }
+  ]
 }
