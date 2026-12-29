@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:22:31.399842Z",
+  "updated_at": "2026-12-29T08:21:30.614472Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -236,6 +236,15 @@
       "revenue_estimate": 2535216670
     },
     {
+      "ticker": "UAL",
+      "company": "United Airlines Holdings",
+      "sector": "Industrials",
+      "date": "2027-01-19",
+      "time": "AMC",
+      "eps_estimate": 1.25,
+      "revenue_estimate": 18564187020
+    },
+    {
       "ticker": "KEY",
       "company": "KeyCorp",
       "sector": "Financials",
@@ -396,15 +405,6 @@
       "time": "AMC",
       "eps_estimate": -0.05,
       "revenue_estimate": 653926970
-    },
-    {
-      "ticker": "BKR",
-      "company": "Baker Hughes",
-      "sector": "Energy",
-      "date": "2027-01-25",
-      "time": "AMC",
-      "eps_estimate": 0.67,
-      "revenue_estimate": 8297021409
     },
     {
       "ticker": "BRO",
@@ -614,15 +614,6 @@
       "revenue_estimate": 6067507350
     },
     {
-      "ticker": "UAL",
-      "company": "United Airlines Holdings",
-      "sector": "Industrials",
-      "date": "2027-01-26",
-      "time": "AMC",
-      "eps_estimate": 1.25,
-      "revenue_estimate": 18564187020
-    },
-    {
       "ticker": "UNP",
       "company": "Union Pacific Corporation",
       "sector": "Industrials",
@@ -666,6 +657,15 @@
       "time": "BMO",
       "eps_estimate": 0.83,
       "revenue_estimate": 10569648810
+    },
+    {
+      "ticker": "BKR",
+      "company": "Baker Hughes",
+      "sector": "Energy",
+      "date": "2027-01-27",
+      "time": "AMC",
+      "eps_estimate": 0.67,
+      "revenue_estimate": 8297021409
     },
     {
       "ticker": "CHRW",
@@ -791,7 +791,7 @@
       "date": "2027-01-27",
       "time": "AMC",
       "eps_estimate": 4.85,
-      "revenue_estimate": 96665390130
+      "revenue_estimate": 96641584920
     },
     {
       "ticker": "NEE",
@@ -1195,7 +1195,7 @@
       "sector": "Energy",
       "date": "2027-01-28",
       "time": "BMO",
-      "eps_estimate": 17.12,
+      "eps_estimate": 17.27,
       "revenue_estimate": 41442791350
     },
     {
@@ -1241,7 +1241,7 @@
       "date": "2027-01-29",
       "time": "BMO",
       "eps_estimate": 3.44,
-      "revenue_estimate": 3313420520
+      "revenue_estimate": 3311524210
     },
     {
       "ticker": "AXP",
@@ -1635,7 +1635,7 @@
       "sector": "Energy",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 18.64,
+      "eps_estimate": 18.84,
       "revenue_estimate": 42914987990
     },
     {
@@ -1644,8 +1644,8 @@
       "sector": "Health Care",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 1.75,
-      "revenue_estimate": 16280350930
+      "eps_estimate": 1.74,
+      "revenue_estimate": 16253880340
     },
     {
       "ticker": "MTCH",
@@ -1698,7 +1698,7 @@
       "sector": "Energy",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 10.0,
+      "eps_estimate": 10.07,
       "revenue_estimate": 44538660840
     },
     {
@@ -2485,7 +2485,7 @@
       "sector": "Consumer Staples",
       "date": "2027-02-08",
       "time": "BMO",
-      "eps_estimate": 0.82,
+      "eps_estimate": 0.86,
       "revenue_estimate": 13465071250
     },
     {
@@ -2925,7 +2925,7 @@
       "sector": "Consumer Staples",
       "date": "2027-02-10",
       "time": "BMO",
-      "eps_estimate": 2.24,
+      "eps_estimate": 2.23,
       "revenue_estimate": 30389738070
     },
     {
@@ -3195,7 +3195,7 @@
       "date": "2027-02-11",
       "time": "AMC",
       "eps_estimate": 4.1,
-      "revenue_estimate": 3498691150
+      "revenue_estimate": 3498251150
     },
     {
       "ticker": "WYNN",
@@ -4093,7 +4093,7 @@
       "sector": "Utilities",
       "date": "2027-02-25",
       "time": "BMO",
-      "eps_estimate": -0.07,
+      "eps_estimate": -0.06,
       "revenue_estimate": 1107914340
     },
     {
@@ -4463,7 +4463,7 @@
       "date": "2027-03-24",
       "time": "BMO",
       "eps_estimate": 1.83,
-      "revenue_estimate": 1886636580
+      "revenue_estimate": 1886416780
     },
     {
       "ticker": "DRI",

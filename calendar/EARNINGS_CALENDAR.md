@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 28, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 29, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 28–Jan 03)
 _No earnings scheduled._
@@ -34,6 +34,7 @@ _No earnings scheduled._
 | Jan 19 | AMC | JBHT | J.B. Hunt | $2.04 |
 | Jan 19 | BMO | MMM | 3M | $2.03 |
 | Jan 19 | BMO | MTB | M&T Bank | $4.99 |
+| Jan 19 | AMC | UAL | United Airlines Holdings | $1.25 |
 | Jan 20 | BMO | KEY | KeyCorp | $0.50 |
 | Jan 20 | BMO | TDY | Teledyne Technologies | $6.74 |
 | Jan 20 | BMO | TEL | TE Connectivity | $3.31 |
@@ -52,7 +53,6 @@ _No earnings scheduled._
 | Jan 22 | BMO | RF | Regions Financial Corporation | $0.69 |
 | Jan 22 | BMO | SLB | Schlumberger | $0.74 |
 | Jan 25 | AMC | ARE | Alexandria Real Estate Equities | $-0.05 |
-| Jan 25 | AMC | BKR | Baker Hughes | $0.67 |
 | Jan 25 | AMC | BRO | Brown & Brown | $0.88 |
 | Jan 25 | AMC | WRB | W. R. Berkley Corporation | $1.20 |
 | Jan 26 | BMO | BA | Boeing | $-0.77 |
@@ -76,12 +76,12 @@ _No earnings scheduled._
 | Jan 26 | AMC | STX | Seagate Technology | $9.27 |
 | Jan 26 | BMO | SYF | Synchrony Financial | $1.97 |
 | Jan 26 | AMC | TXN | Texas Instruments | $2.66 |
-| Jan 26 | AMC | UAL | United Airlines Holdings | $1.25 |
 | Jan 26 | BMO | UNP | Union Pacific Corporation | $3.34 |
 | Jan 26 | BMO | UPS | United Parcel Service | $2.77 |
 | Jan 26 | AMC | V | Visa Inc. | $3.63 |
 | Jan 27 | BMO | ADP | Automatic Data Processing | $2.92 |
 | Jan 27 | BMO | APH | Amphenol | $0.83 |
+| Jan 27 | AMC | BKR | Baker Hughes | $0.67 |
 | Jan 27 | BMO | CHRW | C.H. Robinson | $1.63 |
 | Jan 27 | BMO | DHR | Danaher Corporation | $2.48 |
 | Jan 27 | AMC | FICO | Fair Isaac | $9.57 |
@@ -140,7 +140,7 @@ _No earnings scheduled._
 | Jan 28 | AMC | TMUS | T-Mobile US | $2.58 |
 | Jan 28 | BMO | TSCO | Tractor Supply | $0.40 |
 | Jan 28 | BMO | TT | Trane Technologies | $3.49 |
-| Jan 28 | BMO | VLO | Valero Energy | $17.12 |
+| Jan 28 | BMO | VLO | Valero Energy | $17.27 |
 | Jan 28 | BMO | VZ | Verizon | $1.16 |
 | Jan 28 | AMC | WDC | Western Digital | $5.87 |
 | Jan 28 | AMC | WY | Weyerhaeuser | $-0.09 |
@@ -189,14 +189,14 @@ _No earnings scheduled._
 | Feb 02 | AMC | JKHY | Jack Henry & Associates | $1.74 |
 | Feb 02 | BMO | KMB | Kimberly-Clark | $1.53 |
 | Feb 02 | AMC | MDLZ | Mondelez International | $0.88 |
-| Feb 02 | BMO | MPC | Marathon Petroleum | $18.64 |
-| Feb 02 | BMO | MRK | Merck & Co. | $1.75 |
+| Feb 02 | BMO | MPC | Marathon Petroleum | $18.84 |
+| Feb 02 | BMO | MRK | Merck & Co. | $1.74 |
 | Feb 02 | AMC | MTCH | Match Group | $0.97 |
 | Feb 02 | BMO | PCAR | Paccar | $1.68 |
 | Feb 02 | BMO | PFE | Pfizer | $0.67 |
 | Feb 02 | BMO | PNR | Pentair | $1.16 |
 | Feb 02 | AMC | PRU | Prudential Financial | $3.01 |
-| Feb 02 | BMO | PSX | Phillips 66 | $10.00 |
+| Feb 02 | BMO | PSX | Phillips 66 | $10.07 |
 | Feb 02 | BMO | PYPL | PayPal | $1.43 |
 | Feb 02 | AMC | SMCI | Supermicro | $1.78 |
 | Feb 02 | AMC | SWKS | Skyworks Solutions | $1.25 |
@@ -284,7 +284,7 @@ _No earnings scheduled._
 | Feb 08 | BMO | L | Loews Corporation | — |
 | Feb 08 | BMO | ON | ON Semiconductor | $1.01 |
 | Feb 08 | AMC | PFG | Principal Financial Group | $2.40 |
-| Feb 08 | BMO | TSN | Tyson Foods | $0.82 |
+| Feb 08 | BMO | TSN | Tyson Foods | $0.86 |
 | Feb 09 | AMC | AIZ | Assurant | $5.80 |
 | Feb 09 | AMC | ANET | Arista Networks | $1.29 |
 | Feb 09 | BMO | BDX | Becton Dickinson | $2.35 |
@@ -333,7 +333,7 @@ _No earnings scheduled._
 | Feb 10 | BMO | NI | NiSource | $0.58 |
 | Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.77 |
 | Feb 10 | AMC | PAYC | Paycom | $3.77 |
-| Feb 10 | BMO | PEP | PepsiCo | $2.24 |
+| Feb 10 | BMO | PEP | PepsiCo | $2.23 |
 | Feb 10 | AMC | ROL | Rollins, Inc. | $0.25 |
 | Feb 10 | AMC | SNDK | Sandisk | $7.12 |
 | Feb 10 | BMO | SW | Smurfit Westrock | $0.53 |
@@ -463,7 +463,7 @@ _No earnings scheduled._
 | Feb 25 | AMC | INTU | Intuit | $3.20 |
 | Feb 25 | AMC | MNST | Monster Beverage | $0.27 |
 | Feb 25 | BMO | PEG | Public Service Enterprise Group | $0.81 |
-| Feb 25 | BMO | PNW | Pinnacle West Capital | $-0.07 |
+| Feb 25 | BMO | PNW | Pinnacle West Capital | $-0.06 |
 | Feb 25 | BMO | Q | Qnity Electronics | $1.28 |
 | Feb 25 | BMO | SJM | J.M. Smucker Company (The) | $2.29 |
 | Feb 25 | BMO | SO | Southern Company | $0.34 |
