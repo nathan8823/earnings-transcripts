@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:21:30.614472Z",
+  "updated_at": "2026-12-30T08:20:57.710537Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -207,6 +207,15 @@
       "time": "BMO",
       "eps_estimate": 15.26,
       "revenue_estimate": 17418614400
+    },
+    {
+      "ticker": "IBKR",
+      "company": "Interactive Brokers",
+      "sector": "Financials",
+      "date": "2027-01-19",
+      "time": "AMC",
+      "eps_estimate": 0.73,
+      "revenue_estimate": 1964681000
     },
     {
       "ticker": "JBHT",
@@ -479,15 +488,6 @@
       "revenue_estimate": 20019045860
     },
     {
-      "ticker": "IBKR",
-      "company": "Interactive Brokers",
-      "sector": "Financials",
-      "date": "2027-01-26",
-      "time": "AMC",
-      "eps_estimate": 0.73,
-      "revenue_estimate": 1964681000
-    },
-    {
       "ticker": "IVZ",
       "company": "Invesco",
       "sector": "Financials",
@@ -495,6 +495,15 @@
       "time": "BMO",
       "eps_estimate": 0.76,
       "revenue_estimate": 1382906830
+    },
+    {
+      "ticker": "JCI",
+      "company": "Johnson Controls",
+      "sector": "Industrials",
+      "date": "2027-01-26",
+      "time": "BMO",
+      "eps_estimate": 1.19,
+      "revenue_estimate": 6513742700
     },
     {
       "ticker": "JNJ",
@@ -1321,7 +1330,7 @@
       "sector": "Energy",
       "date": "2027-01-29",
       "time": "BMO",
-      "eps_estimate": 3.96,
+      "eps_estimate": 3.93,
       "revenue_estimate": 122268186720
     },
     {
@@ -1473,8 +1482,8 @@
       "sector": "Industrials",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 1.58,
-      "revenue_estimate": 1789004000
+      "eps_estimate": 1.57,
+      "revenue_estimate": 1789115110
     },
     {
       "ticker": "CAT",
@@ -1972,15 +1981,6 @@
       "revenue_estimate": 964845430
     },
     {
-      "ticker": "JCI",
-      "company": "Johnson Controls",
-      "sector": "Industrials",
-      "date": "2027-02-03",
-      "time": "BMO",
-      "eps_estimate": 1.19,
-      "revenue_estimate": 6513742700
-    },
-    {
       "ticker": "LII",
       "company": "Lennox International",
       "sector": "Industrials",
@@ -2272,7 +2272,7 @@
       "date": "2027-02-04",
       "time": "BMO",
       "eps_estimate": 4.49,
-      "revenue_estimate": 9233702260
+      "revenue_estimate": 9231214660
     },
     {
       "ticker": "MCHP",
@@ -2612,7 +2612,7 @@
       "date": "2027-02-09",
       "time": "BMO",
       "eps_estimate": 0.61,
-      "revenue_estimate": 11301414750
+      "revenue_estimate": 11292148090
     },
     {
       "ticker": "LDOS",
@@ -2809,7 +2809,7 @@
       "date": "2027-02-10",
       "time": "BMO",
       "eps_estimate": 1.9,
-      "revenue_estimate": 5034537680
+      "revenue_estimate": 5033041680
     },
     {
       "ticker": "GNRC",
@@ -2818,7 +2818,7 @@
       "date": "2027-02-10",
       "time": "BMO",
       "eps_estimate": 2.64,
-      "revenue_estimate": 1402561590
+      "revenue_estimate": 1404066500
     },
     {
       "ticker": "HLT",
@@ -3041,8 +3041,8 @@
       "sector": "Financials",
       "date": "2027-02-11",
       "time": "AMC",
-      "eps_estimate": -0.11,
-      "revenue_estimate": 1276962560
+      "eps_estimate": -0.1,
+      "revenue_estimate": 1277930060
     },
     {
       "ticker": "DDOG",
@@ -3158,7 +3158,7 @@
       "sector": "Real Estate",
       "date": "2027-02-11",
       "time": "BMO",
-      "eps_estimate": 0.21,
+      "eps_estimate": 0.2,
       "revenue_estimate": 549746800
     },
     {
@@ -3401,8 +3401,8 @@
       "sector": "Financials",
       "date": "2027-02-17",
       "time": "BMO",
-      "eps_estimate": 3.66,
-      "revenue_estimate": 3146679840
+      "eps_estimate": 3.65,
+      "revenue_estimate": 3145855710
     },
     {
       "ticker": "GRMN",

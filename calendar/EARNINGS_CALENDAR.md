@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 29, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 30, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 28–Jan 03)
 _No earnings scheduled._
@@ -31,6 +31,7 @@ _No earnings scheduled._
 | Jan 19 | BMO | FAST | Fastenal | $0.31 |
 | Jan 19 | BMO | FITB | Fifth Third Bancorp | $1.23 |
 | Jan 19 | BMO | GS | Goldman Sachs | $15.26 |
+| Jan 19 | AMC | IBKR | Interactive Brokers | $0.73 |
 | Jan 19 | AMC | JBHT | J.B. Hunt | $2.04 |
 | Jan 19 | BMO | MMM | 3M | $2.03 |
 | Jan 19 | BMO | MTB | M&T Bank | $4.99 |
@@ -61,8 +62,8 @@ _No earnings scheduled._
 | Jan 26 | AMC | FFIV | F5, Inc. | $4.32 |
 | Jan 26 | BMO | HAL | Halliburton | $0.64 |
 | Jan 26 | BMO | HCA | HCA Healthcare | $8.21 |
-| Jan 26 | AMC | IBKR | Interactive Brokers | $0.73 |
 | Jan 26 | BMO | IVZ | Invesco | $0.76 |
+| Jan 26 | BMO | JCI | Johnson Controls | $1.19 |
 | Jan 26 | BMO | JNJ | Johnson & Johnson | $2.36 |
 | Jan 26 | BMO | LMT | Lockheed Martin | $8.32 |
 | Jan 26 | BMO | MSCI | MSCI Inc. | $5.09 |
@@ -154,7 +155,7 @@ _No earnings scheduled._
 | Jan 29 | BMO | CVX | Chevron Corporation | $5.50 |
 | Jan 29 | BMO | LYB | LyondellBasell | $1.07 |
 | Jan 29 | BMO | REGN | Regeneron Pharmaceuticals | $25.70 |
-| Jan 29 | BMO | XOM | ExxonMobil | $3.96 |
+| Jan 29 | BMO | XOM | ExxonMobil | $3.93 |
 | Feb 01 | BMO | APTV | Aptiv | $1.48 |
 | Feb 01 | BMO | DIS | Walt Disney Company (The) | $2.08 |
 | Feb 01 | AMC | DOC | Healthpeak Properties | — |
@@ -171,7 +172,7 @@ _No earnings scheduled._
 | Feb 02 | AMC | AMGN | Amgen | $5.61 |
 | Feb 02 | BMO | BALL | Ball Corporation | $0.92 |
 | Feb 02 | BMO | BMY | Bristol Myers Squibb | $1.49 |
-| Feb 02 | BMO | BR | Broadridge Financial Solutions | $1.58 |
+| Feb 02 | BMO | BR | Broadridge Financial Solutions | $1.57 |
 | Feb 02 | BMO | CAT | Caterpillar Inc. | $6.48 |
 | Feb 02 | AMC | CB | Chubb Limited | $7.32 |
 | Feb 02 | AMC | CLX | Clorox | $0.99 |
@@ -227,7 +228,6 @@ _No earnings scheduled._
 | Feb 03 | AMC | GOOG | Alphabet Inc.(Class C) | $3.25 |
 | Feb 03 | AMC | GOOGL | Alphabet Inc.(Class A) | $3.25 |
 | Feb 03 | BMO | IEX | IDEX Corporation | $2.30 |
-| Feb 03 | BMO | JCI | Johnson Controls | $1.19 |
 | Feb 03 | BMO | LII | Lennox International | $3.47 |
 | Feb 03 | BMO | LLY | Lilly (Eli) | $11.26 |
 | Feb 03 | AMC | MAA | Mid-America Apartment Communities | — |
@@ -346,7 +346,7 @@ _No earnings scheduled._
 | Feb 11 | AMC | AMAT | Applied Materials | $4.37 |
 | Feb 11 | BMO | BAX | Baxter International | $0.60 |
 | Feb 11 | BMO | CBRE | CBRE Group | $2.62 |
-| Feb 11 | AMC | COIN | Coinbase | $-0.11 |
+| Feb 11 | AMC | COIN | Coinbase | $-0.10 |
 | Feb 11 | BMO | DDOG | Datadog | $0.70 |
 | Feb 11 | BMO | DE | Deere & Company | $2.90 |
 | Feb 11 | AMC | DLR | Digital Realty | $0.43 |
@@ -359,7 +359,7 @@ _No earnings scheduled._
 | Feb 11 | BMO | IQV | IQVIA | $3.57 |
 | Feb 11 | AMC | IR | Ingersoll Rand | $1.01 |
 | Feb 11 | BMO | IRM | Iron Mountain | $0.69 |
-| Feb 11 | BMO | KIM | Kimco Realty | $0.21 |
+| Feb 11 | BMO | KIM | Kimco Realty | $0.20 |
 | Feb 11 | BMO | MCD | McDonald's | $3.18 |
 | Feb 11 | BMO | PCG | PG&E Corporation | $0.40 |
 | Feb 11 | AMC | PSA | Public Storage | $2.08 |
@@ -386,7 +386,7 @@ _No earnings scheduled._
 | Feb 17 | AMC | CVNA | Carvana | $0.38 |
 | Feb 17 | BMO | DASH | DoorDash | $1.52 |
 | Feb 17 | AMC | EIX | Edison International | $1.25 |
-| Feb 17 | BMO | GPN | Global Payments | $3.66 |
+| Feb 17 | BMO | GPN | Global Payments | $3.65 |
 | Feb 17 | BMO | GRMN | Garmin | $3.13 |
 | Feb 17 | AMC | INVH | Invitation Homes | $0.14 |
 | Feb 17 | BMO | MCO | Moody's Corporation | $3.58 |
