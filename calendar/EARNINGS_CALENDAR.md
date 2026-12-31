@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 30, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Dec 31, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 28–Jan 03)
 _No earnings scheduled._
@@ -14,13 +14,13 @@ _No earnings scheduled._
 ## Later (Jan 11+)
 | Date | Time | Ticker | Company | Est. EPS |
 |------|------|--------|---------|----------|
-| Jan 12 | BMO | DAL | Delta Air Lines | $1.39 |
+| Jan 12 | BMO | DAL | Delta Air Lines | $1.37 |
 | Jan 14 | BMO | BLK | BlackRock | $15.28 |
 | Jan 14 | BMO | C | Citigroup | $2.23 |
 | Jan 14 | BMO | JPM | JPMorgan Chase | $5.81 |
 | Jan 14 | BMO | MS | Morgan Stanley | $2.80 |
 | Jan 14 | BMO | WFC | Wells Fargo | $1.82 |
-| Jan 15 | BMO | BAC | Bank of America | $1.11 |
+| Jan 15 | BMO | BAC | Bank of America | $1.10 |
 | Jan 15 | BMO | BK | BNY Mellon | — |
 | Jan 15 | BMO | CFG | Citizens Financial Group | $1.48 |
 | Jan 15 | BMO | PNC | PNC Financial Services | $5.09 |
@@ -35,7 +35,7 @@ _No earnings scheduled._
 | Jan 19 | AMC | JBHT | J.B. Hunt | $2.04 |
 | Jan 19 | BMO | MMM | 3M | $2.03 |
 | Jan 19 | BMO | MTB | M&T Bank | $4.99 |
-| Jan 19 | AMC | UAL | United Airlines Holdings | $1.25 |
+| Jan 19 | AMC | UAL | United Airlines Holdings | $1.28 |
 | Jan 20 | BMO | KEY | KeyCorp | $0.50 |
 | Jan 20 | BMO | TDY | Teledyne Technologies | $6.74 |
 | Jan 20 | BMO | TEL | TE Connectivity | $3.31 |
@@ -44,12 +44,11 @@ _No earnings scheduled._
 | Jan 21 | BMO | GE | GE Aerospace | $2.03 |
 | Jan 21 | BMO | HBAN | Huntington Bancshares | $0.40 |
 | Jan 21 | AMC | ISRG | Intuitive Surgical | $2.95 |
-| Jan 21 | BMO | MKC | McCormick & Company | $0.77 |
 | Jan 21 | AMC | NFLX | Netflix | $0.68 |
 | Jan 21 | BMO | NTRS | Northern Trust | $3.06 |
 | Jan 21 | BMO | PLD | Prologis | $0.76 |
 | Jan 21 | BMO | SCHW | Charles Schwab Corporation | $1.70 |
-| Jan 21 | BMO | TRV | Travelers Companies (The) | $9.96 |
+| Jan 21 | BMO | TRV | Travelers Companies (The) | $9.95 |
 | Jan 22 | BMO | PG | Procter & Gamble | $1.81 |
 | Jan 22 | BMO | RF | Regions Financial Corporation | $0.69 |
 | Jan 22 | BMO | SLB | Schlumberger | $0.74 |
@@ -75,7 +74,6 @@ _No earnings scheduled._
 | Jan 26 | BMO | RTX | RTX Corporation | $1.83 |
 | Jan 26 | BMO | SHW | Sherwin-Williams | $2.34 |
 | Jan 26 | AMC | STX | Seagate Technology | $9.27 |
-| Jan 26 | BMO | SYF | Synchrony Financial | $1.97 |
 | Jan 26 | AMC | TXN | Texas Instruments | $2.66 |
 | Jan 26 | BMO | UNP | Union Pacific Corporation | $3.34 |
 | Jan 26 | BMO | UPS | United Parcel Service | $2.77 |
@@ -93,7 +91,7 @@ _No earnings scheduled._
 | Jan 27 | AMC | IBM | IBM | $4.62 |
 | Jan 27 | AMC | KMI | Kinder Morgan | $0.38 |
 | Jan 27 | AMC | LRCX | Lam Research | $2.35 |
-| Jan 27 | AMC | LUV | Southwest Airlines | $0.72 |
+| Jan 27 | AMC | LUV | Southwest Airlines | $0.73 |
 | Jan 27 | AMC | LVS | Las Vegas Sands | $0.70 |
 | Jan 27 | AMC | META | Meta Platforms | $8.72 |
 | Jan 27 | AMC | MSFT | Microsoft | $4.85 |
@@ -106,6 +104,7 @@ _No earnings scheduled._
 | Jan 27 | AMC | RJF | Raymond James Financial | $3.27 |
 | Jan 27 | AMC | SBUX | Starbucks | $0.75 |
 | Jan 27 | AMC | STLD | Steel Dynamics | $5.70 |
+| Jan 27 | BMO | SYF | Synchrony Financial | $1.97 |
 | Jan 27 | BMO | T | AT&T | $0.54 |
 | Jan 27 | AMC | TER | Teradyne | $2.13 |
 | Jan 27 | AMC | TSLA | Tesla, Inc. | $0.50 |
@@ -123,12 +122,13 @@ _No earnings scheduled._
 | Jan 28 | BMO | DOV | Dover Corporation | $2.79 |
 | Jan 28 | BMO | DOW | Dow Inc. | $0.53 |
 | Jan 28 | BMO | ELV | Elevance Health | $2.07 |
-| Jan 28 | AMC | HIG | Hartford (The) | $3.22 |
+| Jan 28 | AMC | HIG | Hartford (The) | $3.21 |
 | Jan 28 | BMO | HON | Honeywell | $2.45 |
 | Jan 28 | AMC | INTC | Intel | $0.25 |
 | Jan 28 | AMC | KLAC | KLA Corporation | $1.45 |
 | Jan 28 | BMO | LHX | L3Harris | $3.18 |
 | Jan 28 | BMO | MA | Mastercard | $5.11 |
+| Jan 28 | BMO | MKC | McCormick & Company | $0.77 |
 | Jan 28 | BMO | MO | Altria | $1.38 |
 | Jan 28 | BMO | MRSH | Marsh McLennan | $2.21 |
 | Jan 28 | BMO | NDAQ | Nasdaq, Inc. | $1.07 |
@@ -145,7 +145,7 @@ _No earnings scheduled._
 | Jan 28 | BMO | VZ | Verizon | $1.16 |
 | Jan 28 | AMC | WDC | Western Digital | $5.87 |
 | Jan 28 | AMC | WY | Weyerhaeuser | $-0.09 |
-| Jan 29 | BMO | AON | Aon plc | $4.78 |
+| Jan 29 | BMO | AON | Aon plc | $4.77 |
 | Jan 29 | BMO | APD | Air Products | $3.44 |
 | Jan 29 | BMO | AXP | American Express | $4.28 |
 | Jan 29 | BMO | BEN | Franklin Resources | $0.75 |
@@ -208,7 +208,7 @@ _No earnings scheduled._
 | Feb 03 | BMO | ABBV | AbbVie | $3.88 |
 | Feb 03 | AMC | AFL | Aflac | $1.77 |
 | Feb 03 | AMC | ALGN | Align Technology | $3.05 |
-| Feb 03 | AMC | ALL | Allstate | $10.30 |
+| Feb 03 | AMC | ALL | Allstate | $10.45 |
 | Feb 03 | AMC | ATO | Atmos Energy | $2.59 |
 | Feb 03 | BMO | AVY | Avery Dennison | $2.41 |
 | Feb 03 | BMO | BG | Bunge Global | $3.13 |
@@ -219,7 +219,7 @@ _No earnings scheduled._
 | Feb 03 | AMC | CPAY | Corpay | $7.67 |
 | Feb 03 | BMO | CTSH | Cognizant | $1.50 |
 | Feb 03 | BMO | EFX | Equifax | $2.12 |
-| Feb 03 | AMC | EG | Everest Group | $14.31 |
+| Feb 03 | AMC | EG | Everest Group | $14.36 |
 | Feb 03 | BMO | EL | Estée Lauder Companies (The) | $1.22 |
 | Feb 03 | AMC | ESS | Essex Property Trust | $1.50 |
 | Feb 03 | BMO | FTV | Fortive | $0.90 |
@@ -268,7 +268,7 @@ _No earnings scheduled._
 | Feb 04 | AMC | NWS | News Corp(Class B) | $0.46 |
 | Feb 04 | AMC | NWSA | News Corp(Class A) | $0.46 |
 | Feb 04 | BMO | PM | Philip Morris International | $1.81 |
-| Feb 04 | AMC | REG | Regency Centers | $0.63 |
+| Feb 04 | AMC | REG | Regency Centers | $0.62 |
 | Feb 04 | BMO | RL | Ralph Lauren Corporation | $6.88 |
 | Feb 04 | BMO | ROK | Rockwell Automation | $3.02 |
 | Feb 04 | BMO | SNA | Snap-on | $4.96 |
@@ -323,7 +323,7 @@ _No earnings scheduled._
 | Feb 10 | BMO | FISV | Fiserv | $1.90 |
 | Feb 10 | BMO | GNRC | Generac | $2.64 |
 | Feb 10 | BMO | HLT | Hilton Worldwide | $2.39 |
-| Feb 10 | AMC | HOOD | Robinhood Markets | $0.55 |
+| Feb 10 | AMC | HOOD | Robinhood Markets | $0.54 |
 | Feb 10 | AMC | HST | Host Hotels & Resorts | $0.25 |
 | Feb 10 | BMO | HUM | Humana | $-7.54 |
 | Feb 10 | AMC | IFF | International Flavors & Fragrances | $0.65 |
@@ -346,7 +346,7 @@ _No earnings scheduled._
 | Feb 11 | AMC | AMAT | Applied Materials | $4.37 |
 | Feb 11 | BMO | BAX | Baxter International | $0.60 |
 | Feb 11 | BMO | CBRE | CBRE Group | $2.62 |
-| Feb 11 | AMC | COIN | Coinbase | $-0.10 |
+| Feb 11 | AMC | COIN | Coinbase | $-0.08 |
 | Feb 11 | BMO | DDOG | Datadog | $0.70 |
 | Feb 11 | BMO | DE | Deere & Company | $2.90 |
 | Feb 11 | AMC | DLR | Digital Realty | $0.43 |
