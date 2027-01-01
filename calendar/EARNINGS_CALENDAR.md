@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Dec 31, 2026 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Jan 01, 2027 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 28–Jan 03)
 _No earnings scheduled._
@@ -75,7 +75,6 @@ _No earnings scheduled._
 | Jan 26 | BMO | SHW | Sherwin-Williams | $2.34 |
 | Jan 26 | AMC | STX | Seagate Technology | $9.27 |
 | Jan 26 | AMC | TXN | Texas Instruments | $2.66 |
-| Jan 26 | BMO | UNP | Union Pacific Corporation | $3.34 |
 | Jan 26 | BMO | UPS | United Parcel Service | $2.77 |
 | Jan 26 | AMC | V | Visa Inc. | $3.63 |
 | Jan 27 | BMO | ADP | Automatic Data Processing | $2.92 |
@@ -136,11 +135,13 @@ _No earnings scheduled._
 | Jan 28 | BMO | PH | Parker Hannifin | $8.87 |
 | Jan 28 | BMO | PHM | PulteGroup | $2.51 |
 | Jan 28 | AMC | RMD | ResMed | $2.99 |
+| Jan 28 | AMC | SNDK | Sandisk | $7.12 |
 | Jan 28 | AMC | SYK | Stryker Corporation | $5.03 |
 | Jan 28 | BMO | TMO | Thermo Fisher Scientific | $7.12 |
 | Jan 28 | AMC | TMUS | T-Mobile US | $2.58 |
 | Jan 28 | BMO | TSCO | Tractor Supply | $0.40 |
 | Jan 28 | BMO | TT | Trane Technologies | $3.49 |
+| Jan 28 | BMO | UNP | Union Pacific Corporation | $3.34 |
 | Jan 28 | BMO | VLO | Valero Energy | $17.27 |
 | Jan 28 | BMO | VZ | Verizon | $1.16 |
 | Jan 28 | AMC | WDC | Western Digital | $5.87 |
@@ -165,7 +166,7 @@ _No earnings scheduled._
 | Feb 01 | AMC | PLTR | Palantir Technologies | $0.52 |
 | Feb 01 | BMO | RVTY | Revvity | $1.62 |
 | Feb 01 | AMC | SPG | Simon Property Group | $1.94 |
-| Feb 02 | BMO | ADM | Archer Daniels Midland | $1.39 |
+| Feb 02 | BMO | ADM | Archer Daniels Midland | $1.38 |
 | Feb 02 | AMC | AMCR | Amcor | $0.80 |
 | Feb 02 | AMC | AMD | Advanced Micro Devices | $2.94 |
 | Feb 02 | BMO | AME | Ametek | $2.31 |
@@ -295,7 +296,7 @@ _No earnings scheduled._
 | Feb 09 | BMO | DUK | Duke Energy | $1.43 |
 | Feb 09 | BMO | ECL | Ecolab | $2.19 |
 | Feb 09 | AMC | EW | Edwards Lifesciences | $0.66 |
-| Feb 09 | AMC | GILD | Gilead Sciences | $1.09 |
+| Feb 09 | AMC | GILD | Gilead Sciences | $1.08 |
 | Feb 09 | BMO | HAS | Hasbro | $1.47 |
 | Feb 09 | BMO | INCY | Incyte | $1.94 |
 | Feb 09 | BMO | KO | Coca-Cola Company (The) | $0.61 |
@@ -331,11 +332,10 @@ _No earnings scheduled._
 | Feb 10 | AMC | MET | MetLife | $2.62 |
 | Feb 10 | BMO | MLM | Martin Marietta Materials | $3.05 |
 | Feb 10 | BMO | NI | NiSource | $0.58 |
-| Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.77 |
+| Feb 10 | AMC | ORLY | O’Reilly Automotive | $0.78 |
 | Feb 10 | AMC | PAYC | Paycom | $3.77 |
 | Feb 10 | BMO | PEP | PepsiCo | $2.23 |
 | Feb 10 | AMC | ROL | Rollins, Inc. | $0.25 |
-| Feb 10 | AMC | SNDK | Sandisk | $7.12 |
 | Feb 10 | BMO | SW | Smurfit Westrock | $0.53 |
 | Feb 10 | AMC | TYL | Tyler Technologies | $3.42 |
 | Feb 10 | AMC | UDR | UDR, Inc. | — |

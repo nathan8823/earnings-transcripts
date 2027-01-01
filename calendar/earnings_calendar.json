@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:21:25.600635Z",
+  "updated_at": "2027-01-01T08:21:49.007940Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -170,7 +170,7 @@
       "date": "2027-01-15",
       "time": "BMO",
       "eps_estimate": 1.41,
-      "revenue_estimate": 8071148990
+      "revenue_estimate": 8062990320
     },
     {
       "ticker": "DHI",
@@ -206,7 +206,7 @@
       "date": "2027-01-19",
       "time": "BMO",
       "eps_estimate": 15.26,
-      "revenue_estimate": 17418614400
+      "revenue_estimate": 17357667140
     },
     {
       "ticker": "IBKR",
@@ -251,7 +251,7 @@
       "date": "2027-01-19",
       "time": "AMC",
       "eps_estimate": 1.28,
-      "revenue_estimate": 18524557530
+      "revenue_estimate": 18505520360
     },
     {
       "ticker": "KEY",
@@ -260,7 +260,7 @@
       "date": "2027-01-20",
       "time": "BMO",
       "eps_estimate": 0.5,
-      "revenue_estimate": 2124690150
+      "revenue_estimate": 2123425810
     },
     {
       "ticker": "TDY",
@@ -287,7 +287,7 @@
       "date": "2027-01-20",
       "time": "BMO",
       "eps_estimate": 1.2,
-      "revenue_estimate": 5211822380
+      "revenue_estimate": 5203456620
     },
     {
       "ticker": "FCX",
@@ -605,15 +605,6 @@
       "revenue_estimate": 6067507350
     },
     {
-      "ticker": "UNP",
-      "company": "Union Pacific Corporation",
-      "sector": "Industrials",
-      "date": "2027-01-26",
-      "time": "BMO",
-      "eps_estimate": 3.34,
-      "revenue_estimate": 7176159700
-    },
-    {
       "ticker": "UPS",
       "company": "United Parcel Service",
       "sector": "Industrials",
@@ -755,7 +746,7 @@
       "date": "2027-01-27",
       "time": "AMC",
       "eps_estimate": 0.73,
-      "revenue_estimate": 9220278750
+      "revenue_estimate": 9197386330
     },
     {
       "ticker": "LVS",
@@ -899,7 +890,7 @@
       "date": "2027-01-27",
       "time": "AMC",
       "eps_estimate": 0.5,
-      "revenue_estimate": 29135453040
+      "revenue_estimate": 29134046370
     },
     {
       "ticker": "TXT",
@@ -1154,6 +1145,15 @@
       "revenue_estimate": 1457000670
     },
     {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "sector": "Information Technology",
+      "date": "2027-01-28",
+      "time": "AMC",
+      "eps_estimate": 7.12,
+      "revenue_estimate": 12468370610
+    },
+    {
       "ticker": "SYK",
       "company": "Stryker Corporation",
       "sector": "Health Care",
@@ -1197,6 +1197,15 @@
       "time": "BMO",
       "eps_estimate": 3.49,
       "revenue_estimate": 6060678560
+    },
+    {
+      "ticker": "UNP",
+      "company": "Union Pacific Corporation",
+      "sector": "Industrials",
+      "date": "2027-01-28",
+      "time": "BMO",
+      "eps_estimate": 3.34,
+      "revenue_estimate": 7176159700
     },
     {
       "ticker": "VLO",
@@ -1419,8 +1428,8 @@
       "sector": "Consumer Staples",
       "date": "2027-02-02",
       "time": "BMO",
-      "eps_estimate": 1.39,
-      "revenue_estimate": 21868282420
+      "eps_estimate": 1.38,
+      "revenue_estimate": 21423425940
     },
     {
       "ticker": "AMCR",
@@ -1438,7 +1447,7 @@
       "date": "2027-02-02",
       "time": "AMC",
       "eps_estimate": 2.94,
-      "revenue_estimate": 17056738549
+      "revenue_estimate": 17054088220
     },
     {
       "ticker": "AME",
@@ -1798,7 +1807,7 @@
       "date": "2027-02-03",
       "time": "AMC",
       "eps_estimate": 3.05,
-      "revenue_estimate": 1014129820
+      "revenue_estimate": 1013946600
     },
     {
       "ticker": "ALL",
@@ -1834,7 +1843,7 @@
       "date": "2027-02-03",
       "time": "BMO",
       "eps_estimate": 3.13,
-      "revenue_estimate": 24274808880
+      "revenue_estimate": 24501247100
     },
     {
       "ticker": "CCI",
@@ -2584,7 +2593,7 @@
       "sector": "Health Care",
       "date": "2027-02-09",
       "time": "AMC",
-      "eps_estimate": 1.09,
+      "eps_estimate": 1.08,
       "revenue_estimate": 8334706099
     },
     {
@@ -2907,7 +2916,7 @@
       "sector": "Consumer Discretionary",
       "date": "2027-02-10",
       "time": "AMC",
-      "eps_estimate": 0.77,
+      "eps_estimate": 0.78,
       "revenue_estimate": 4696491770
     },
     {
@@ -2936,15 +2945,6 @@
       "time": "AMC",
       "eps_estimate": 0.25,
       "revenue_estimate": 965760730
-    },
-    {
-      "ticker": "SNDK",
-      "company": "Sandisk",
-      "sector": "Information Technology",
-      "date": "2027-02-10",
-      "time": "AMC",
-      "eps_estimate": 7.12,
-      "revenue_estimate": 12468370610
     },
     {
       "ticker": "SW",
@@ -4256,7 +4256,7 @@
       "date": "2027-03-03",
       "time": "AMC",
       "eps_estimate": 3.83,
-      "revenue_estimate": 38800472370
+      "revenue_estimate": 38801644780
     },
     {
       "ticker": "BF-B",
