@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:21:49.007940Z",
+  "updated_at": "2027-01-02T08:19:17.353938Z",
   "source": "Yahoo Finance via yfinance",
   "total_companies": 501,
   "earnings": [
@@ -952,8 +952,8 @@
       "sector": "Industrials",
       "date": "2027-01-28",
       "time": "BMO",
-      "eps_estimate": 0.84,
-      "revenue_estimate": 816779330
+      "eps_estimate": 0.85,
+      "revenue_estimate": 831801400
     },
     {
       "ticker": "BX",
@@ -1043,7 +1043,7 @@
       "date": "2027-01-28",
       "time": "AMC",
       "eps_estimate": 0.25,
-      "revenue_estimate": 15617278600
+      "revenue_estimate": 15619348560
     },
     {
       "ticker": "KLAC",
@@ -1789,7 +1789,7 @@
       "date": "2027-02-03",
       "time": "BMO",
       "eps_estimate": 3.88,
-      "revenue_estimate": 18402925730
+      "revenue_estimate": 18353666480
     },
     {
       "ticker": "AFL",
@@ -2845,7 +2845,7 @@
       "date": "2027-02-10",
       "time": "AMC",
       "eps_estimate": 0.54,
-      "revenue_estimate": 1491798680
+      "revenue_estimate": 1490058750
     },
     {
       "ticker": "HST",
@@ -4489,8 +4489,8 @@
       "sector": "Financials",
       "date": "2027-03-30",
       "time": "BMO",
-      "eps_estimate": 4.89,
-      "revenue_estimate": 646867930
+      "eps_estimate": 4.88,
+      "revenue_estimate": 646897710
     },
     {
       "ticker": "NKE",

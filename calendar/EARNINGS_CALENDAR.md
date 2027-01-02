@@ -1,5 +1,5 @@
 # S&P 500 Earnings Calendar
-> Last updated: Jan 01, 2027 &middot; Source: Yahoo Finance &middot; Auto-updated daily
+> Last updated: Jan 02, 2027 &middot; Source: Yahoo Finance &middot; Auto-updated daily
 
 ## This Week (Dec 28–Jan 03)
 _No earnings scheduled._
@@ -113,7 +113,7 @@ _No earnings scheduled._
 | Jan 28 | BMO | ABT | Abbott Laboratories | $1.64 |
 | Jan 28 | AMC | AJG | Arthur J. Gallagher & Co. | $2.71 |
 | Jan 28 | BMO | AMP | Ameriprise Financial | $12.27 |
-| Jan 28 | BMO | AOS | A. O. Smith | $0.84 |
+| Jan 28 | BMO | AOS | A. O. Smith | $0.85 |
 | Jan 28 | BMO | BX | Blackstone Inc. | $1.72 |
 | Jan 28 | BMO | CMCSA | Comcast | $0.61 |
 | Jan 28 | AMC | CSX | CSX Corporation | $0.52 |
@@ -507,6 +507,6 @@ _No earnings scheduled._
 | Mar 24 | BMO | PAYX | Paychex | $1.83 |
 | Mar 25 | BMO | DRI | Darden Restaurants | $3.26 |
 | Mar 29 | BMO | CCL | Carnival | $0.08 |
-| Mar 30 | BMO | FDS | FactSet | $4.89 |
+| Mar 30 | BMO | FDS | FactSet | $4.88 |
 | Mar 30 | AMC | NKE | Nike, Inc. | $0.24 |
 
